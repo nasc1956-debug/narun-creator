@@ -47,7 +47,8 @@ python3 -m http.server 8000
 `js/config.js` 의 `cafeUrl`(네이버 카페 `narunaicreator`)과
 `blogName`·`blogUrl`(네이버 블로그 「부산 북구 별빛 길잡이」, `https://blog.naver.com/start2024-`)
 한 곳만 고치면 사이트의 모든 카페·블로그 링크가 함께 바뀝니다.
-블로그 링크는 연구소 소개(프로필 카드·본문), 네이버 카페 섹션, 푸터, 404 페이지에 있습니다.
+블로그 링크는 첫 화면(히어로) 버튼, 연구소 소개(프로필 카드·본문), 네이버 카페 섹션, 푸터, 404 페이지에 있습니다.
+히어로의 「네이버 블로그 바로가기」 버튼은 `data-blog-link` 표시를 달아 두어 위 `blogUrl`을 따릅니다.
 
 유페이퍼 작가 서점 전체 주소는 `upaperUrl`(`https://glassinkorea.upaper.kr/`) 한 곳에서 관리합니다.
 `data-upaper-store` 표시가 붙은 링크(출판 도서관 안내, 프로필 카드, 푸터)가 모두 이 주소로 바뀝니다.

@@ -55,7 +55,7 @@
 
   /* ---------------- 블로그 주소 일괄 적용 ---------------- */
   if (CFG.blogUrl) {
-    $$('a[href*="blog.naver.com/start2024-"]').forEach(function (a) { a.href = CFG.blogUrl; });
+    $$('a[data-blog-link], a[href*="blog.naver.com/start2024-"]').forEach(function (a) { a.href = CFG.blogUrl; });
   }
 
   /* ---------------- 유페이퍼 작가 서점 주소 일괄 적용 ---------------- */

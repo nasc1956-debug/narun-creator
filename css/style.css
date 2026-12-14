@@ -251,14 +251,15 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   display: block; font-size: .74rem; letter-spacing: .14em; font-weight: 800;
   color: var(--gold); margin-bottom: 8px;
 }
-.profile-blog a {
+.profile-blog a, .profile-store a {
   display: inline-flex; align-items: center; gap: 8px;
   color: var(--ivory); text-decoration: none; font-size: .95rem; font-weight: 600;
   border-bottom: 1px solid rgba(213, 181, 117, .55); padding-bottom: 3px;
   transition: color .16s ease, border-color .16s ease;
 }
-.profile-blog a:hover { color: var(--gold-light); border-bottom-color: var(--gold-light); }
-.profile-blog a svg { width: 16px; height: 16px; flex: none; }
+.profile-blog a:hover, .profile-store a:hover { color: var(--gold-light); border-bottom-color: var(--gold-light); }
+.profile-blog a svg, .profile-store a svg { width: 16px; height: 16px; flex: none; }
+.profile-store { margin: 18px 0 0; }
 .about-body a { color: var(--navy); text-decoration: underline; font-weight: 600; }
 .about-body a:hover { color: var(--gold-deep, #a9832f); }
 
@@ -359,6 +360,21 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   cursor: default;
 }
 .library-note { margin: 26px 0 0; font-size: .88rem; color: var(--muted); line-height: 1.8; }
+
+/* ---------- 도서관: 유페이퍼 작가 서점 안내 ---------- */
+.store-cta {
+  margin-top: 22px; padding: 22px 24px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 14px 24px;
+  background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+  border-radius: var(--radius); box-shadow: var(--shadow-sm);
+}
+.store-cta-text strong {
+  display: block; font-family: var(--font-serif); font-size: 1.02rem; color: var(--navy);
+}
+.store-cta-text p { margin: 6px 0 0; font-size: .88rem; color: var(--ink-soft); line-height: 1.7; }
+.store-cta .btn { flex: none; }
+.cta-arrow { font-size: 1.05em; line-height: 1; }
 .notice {
   background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--gold);
   padding: 16px 18px; border-radius: var(--radius-sm); font-size: .92rem;
@@ -562,6 +578,8 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .book-count { width: 100%; }
   .keyword-list { gap: 8px 18px; font-size: .7rem; }
   .footer-links { gap: 6px 14px; }
+  .store-cta { padding: 20px 18px; }
+  .store-cta .btn { width: 100%; }
   .form-actions .btn { flex: 1 1 100%; }
   .cafe-banner-text { padding: 28px 22px 32px; }
 }

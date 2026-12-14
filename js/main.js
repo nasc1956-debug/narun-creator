@@ -58,6 +58,11 @@
     $$('a[href*="blog.naver.com/start2024-"]').forEach(function (a) { a.href = CFG.blogUrl; });
   }
 
+  /* ---------------- 유페이퍼 작가 서점 주소 일괄 적용 ---------------- */
+  if (CFG.upaperUrl) {
+    $$('a[data-upaper-store]').forEach(function (a) { a.href = CFG.upaperUrl; });
+  }
+
   /* ---------------- 연도 ---------------- */
   var yearEl = $("#year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());

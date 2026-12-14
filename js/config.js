@@ -22,6 +22,11 @@ window.NARUN_CONFIG = {
   blogName: "부산 북구 별빛 길잡이",
   blogUrl: "https://blog.naver.com/start2024-",
 
+  /* 유페이퍼 작가 서점 (전체 도서 보기) ------------------------------
+     data-upaper-store 표시가 붙은 모든 링크가 이 주소로 바뀝니다.
+     작가 서점 주소가 바뀌면 이 한 줄만 고치면 됩니다. */
+  upaperUrl: "https://glassinkorea.upaper.kr/",
+
   /* 도서 목록 데이터 ------------------------------------------------ */
   booksData: "data/books.json",
 

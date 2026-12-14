@@ -9,7 +9,7 @@ GitHub Pages 등 무료 정적 호스팅에 그대로 올릴 수 있습니다.
 index.html          메인 페이지(한 장으로 된 랜딩 페이지)
 404.html            없는 주소로 들어왔을 때 보이는 페이지
 css/style.css       디자인(색·여백·반응형)
-js/config.js        ★ 설정 파일 — 카페 주소, 문의 접수 방식
+js/config.js        ★ 설정 파일 — 카페·블로그 주소, 문의 접수 방식
 js/main.js          도서 목록 표시·메뉴·문의 동작
 data/books.json     ★ 도서 목록 데이터(책 추가·수정은 여기서)
 images/             표지·배너·공유 이미지
@@ -42,19 +42,26 @@ python3 -m http.server 8000
 3. 저장소 → **Settings → Pages → Source: Deploy from a branch → main / (root)** → Save.
 4. 1~2분 뒤 `https://내아이디.github.io/저장소이름/` 이 열립니다.
 
-## 3) 책 추가·수정
+## 3) 카페·블로그 주소
+
+`js/config.js` 의 `cafeUrl`(네이버 카페 `narunaicreator`)과
+`blogName`·`blogUrl`(네이버 블로그 「부산 북구 별빛 길잡이」, `https://blog.naver.com/start2024-`)
+한 곳만 고치면 사이트의 모든 카페·블로그 링크가 함께 바뀝니다.
+블로그 링크는 연구소 소개(프로필 카드·본문), 네이버 카페 섹션, 푸터, 404 페이지에 있습니다.
+
+## 4) 책 추가·수정
 
 `data/books.json` 의 `books` 배열에 항목을 하나 더 넣으면 카드가 자동으로 생깁니다.
 표지 이미지는 `images/` 에 넣고 `cover` 경로를 적습니다.
 
-## 4) 문의 접수 연결
+## 5) 문의 접수 연결
 
 `js/config.js` 의 `contact` 부분만 고치면 됩니다.
 지금은 `mode: "googleForm"` — 구글 설문지로 접수되는 상태입니다(문의 영역이 ‘문의 설문지 열기’ 버튼 하나로 바뀝니다).
 설문지를 새로 만들었다면 `googleFormUrl` 한 줄만 새 주소로 바꿔 주세요.
 자세한 절차는 `NA_RUN_AI_홈페이지_운영매뉴얼.md` 의 「문의 폼 연결」을 보세요.
 
-## 5) 지켜야 할 것
+## 6) 지켜야 할 것
 
 - 비밀번호·API 키·주민번호 같은 개인정보를 이 폴더에 넣지 마세요. (모두 공개됩니다)
 - 확인되지 않은 ISBN·출간일·가격·구매 링크를 적지 마세요.

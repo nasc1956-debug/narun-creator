@@ -47,11 +47,14 @@ window.NARUN_CONFIG = {
                                   subject: "entry.3333333333", message: "entry.4444444444" }
      ------------------------------------------------------------------ */
   contact: {
-    /* 지금은 자동 접수 없이 이메일(mailto)로만 받습니다. FormSubmit은 활성화가 끝나지 않아 꺼 두었습니다.
-       (시도 기록은 운영매뉴얼 5-3 참고. 2026-12-14) */
-    mode: "pending",
+    /* 2026-12-14: 승천 님이 만든 Google 설문지와 연결했습니다.
+       문의 영역이 ‘문의 설문지 열기’ 버튼으로 바뀌고, 응답은 구글 드라이브(설문지 응답)에 쌓입니다.
+       FormSubmit은 활성화가 끝나지 않아 꺼 두었습니다. (시도 기록은 운영매뉴얼 5-3 참고)
+       설문지를 새로 만들어 주소가 바뀌면 아래 googleFormUrl 한 줄만 고치면 됩니다. */
+    mode: "googleForm",
     formAction: "https://formsubmit.co/10407191c04cce17d69d28bbc1d1e156",
-    googleFormUrl: "",
+    googleFormUrl:
+      "https://docs.google.com/forms/d/e/1FAIpQLSfa5lIkF_vJr4Y8by_L2P8GtSO-_1C5JwQzx26UD5NSXNd0cQ/viewform",
     fields: {},
     email: "glassinkorea@daum.net",
     emailSubject: "[NA RUN AI 연구소] 홈페이지 문의",

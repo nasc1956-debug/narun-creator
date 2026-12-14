@@ -428,8 +428,16 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .form-pending p:last-child { margin-bottom: 0; }
 .pending-title { font-weight: 800; color: var(--navy) !important; }
 .form-ready { border-left: 4px solid var(--gold); background: rgba(213, 181, 117, .16); }
-.form-google { margin-bottom: 22px; }
-.form-google p { font-size: .95rem; }
+.form-google {
+  background: rgba(20, 36, 64, .045); border: 1px solid rgba(20, 36, 64, .14);
+  border-left: 4px solid var(--gold); border-radius: var(--radius-sm);
+  padding: 18px 20px; margin-bottom: 22px;
+}
+.form-google p { font-size: .95rem; margin: 0 0 .7em; color: var(--ink-soft); }
+.form-google .pending-title { font-size: 1.02rem; margin-bottom: .5em; }
+.form-google .btn { margin-bottom: .2em; }
+.form-google .form-google-alt { margin: .9em 0 0; font-size: .88rem; }
+.form-google .form-google-alt a { color: var(--navy); text-decoration: underline; }
 
 .contact-form { display: grid; gap: 18px; }
 .field { display: grid; gap: 6px; }

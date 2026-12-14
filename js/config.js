@@ -47,7 +47,9 @@ window.NARUN_CONFIG = {
                                   subject: "entry.3333333333", message: "entry.4444444444" }
      ------------------------------------------------------------------ */
   contact: {
-    mode: "formSubmit",
+    /* 지금은 자동 접수 없이 이메일(mailto)로만 받습니다. FormSubmit은 활성화가 끝나지 않아 꺼 두었습니다.
+       (시도 기록은 운영매뉴얼 5-3 참고. 2026-12-14) */
+    mode: "pending",
     formAction: "https://formsubmit.co/10407191c04cce17d69d28bbc1d1e156",
     googleFormUrl: "",
     fields: {},

@@ -53,6 +53,11 @@
     $$('a[href*="cafe.naver.com/narunaicreator"]').forEach(function (a) { a.href = CFG.cafeUrl; });
   }
 
+  /* ---------------- 블로그 주소 일괄 적용 ---------------- */
+  if (CFG.blogUrl) {
+    $$('a[href*="blog.naver.com/start2024-"]').forEach(function (a) { a.href = CFG.blogUrl; });
+  }
+
   /* ---------------- 연도 ---------------- */
   var yearEl = $("#year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());

@@ -17,6 +17,11 @@ window.NARUN_CONFIG = {
   /* 네이버 카페 (모든 카페 버튼이 이 주소로 갑니다) ------------------ */
   cafeUrl: "https://cafe.naver.com/narunaicreator",
 
+  /* 운영자 네이버 블로그 (모든 블로그 링크가 이 주소로 갑니다) ---------
+     2026-12-14에 확인한 실제 블로그 제목: 「부산 북구 별빛 길잡이」 */
+  blogName: "부산 북구 별빛 길잡이",
+  blogUrl: "https://blog.naver.com/start2024-",
+
   /* 도서 목록 데이터 ------------------------------------------------ */
   booksData: "data/books.json",
 

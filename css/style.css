@@ -243,6 +243,24 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   display: block; font-size: .74rem; letter-spacing: .14em; font-weight: 800;
   color: var(--gold); margin-bottom: 3px;
 }
+.profile-blog {
+  margin: 24px 0 0; padding-top: 20px;
+  border-top: 1px solid rgba(213, 181, 117, .28);
+}
+.profile-blog-label {
+  display: block; font-size: .74rem; letter-spacing: .14em; font-weight: 800;
+  color: var(--gold); margin-bottom: 8px;
+}
+.profile-blog a {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--ivory); text-decoration: none; font-size: .95rem; font-weight: 600;
+  border-bottom: 1px solid rgba(213, 181, 117, .55); padding-bottom: 3px;
+  transition: color .16s ease, border-color .16s ease;
+}
+.profile-blog a:hover { color: var(--gold-light); border-bottom-color: var(--gold-light); }
+.profile-blog a svg { width: 16px; height: 16px; flex: none; }
+.about-body a { color: var(--navy); text-decoration: underline; font-weight: 600; }
+.about-body a:hover { color: var(--gold-deep, #a9832f); }
 
 .about-body p { color: var(--ink-soft); }
 .sub-title { margin-top: 30px; font-size: 1.05rem; }
@@ -408,6 +426,11 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .cafe-banner p { color: rgba(245, 241, 232, .92); }
 .cafe-steps { margin: 0 0 26px; padding-left: 1.2em; font-size: .95rem; }
 .cafe-steps li { margin-bottom: 6px; }
+.cafe-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+.cafe-actions .btn { margin-top: 0; }
+.cafe-blog-note { margin: 18px 0 0; font-size: .92rem; }
+.cafe-blog-note a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.cafe-blog-note a:hover { color: var(--gold); }
 .cafe-banner .btn { margin-top: 4px; }
 .cafe-note { margin: 22px 0 0; font-size: .84rem; color: rgba(245, 241, 232, .74); }
 

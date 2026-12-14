@@ -1,0 +1,60 @@
+# NA RUN AI 크리에이터 연구소 — 홈페이지 소스
+
+별빛길잡이 러너 나승천의 공식 홈페이지(정적 사이트)입니다.
+GitHub Pages 등 무료 정적 호스팅에 그대로 올릴 수 있습니다.
+
+## 폴더 구조
+
+```
+index.html          메인 페이지(한 장으로 된 랜딩 페이지)
+404.html            없는 주소로 들어왔을 때 보이는 페이지
+css/style.css       디자인(색·여백·반응형)
+js/config.js        ★ 설정 파일 — 카페 주소, 문의 접수 방식
+js/main.js          도서 목록 표시·메뉴·문의 동작
+data/books.json     ★ 도서 목록 데이터(책 추가·수정은 여기서)
+images/             표지·배너·공유 이미지
+favicon.svg         브라우저 탭 아이콘
+robots.txt          검색 로봇 안내
+sitemap.xml         검색엔진용 주소 목록
+tools/set_site_url.py  배포 주소를 한 번에 바꾸는 도우미
+.nojekyll           GitHub Pages 가 파일을 그대로 올리도록 하는 표시
+```
+
+## 1) 내 컴퓨터에서 미리 보기
+
+```bash
+cd narunai-site
+python3 -m http.server 8000
+```
+
+브라우저에서 <http://localhost:8000> 을 엽니다.
+(도서 목록은 `data/books.json` 을 읽어 오므로, 파일을 더블클릭해 여는 방식에서는 보이지 않습니다.)
+
+## 2) 배포 (GitHub Pages)
+
+1. **배포 직후 한 번**: 실제 주소로 바꿉니다.
+
+   ```bash
+   python3 tools/set_site_url.py https://내아이디.github.io/저장소이름/
+   ```
+
+2. GitHub 저장소에 이 폴더의 파일을 모두 올립니다.
+3. 저장소 → **Settings → Pages → Source: Deploy from a branch → main / (root)** → Save.
+4. 1~2분 뒤 `https://내아이디.github.io/저장소이름/` 이 열립니다.
+
+## 3) 책 추가·수정
+
+`data/books.json` 의 `books` 배열에 항목을 하나 더 넣으면 카드가 자동으로 생깁니다.
+표지 이미지는 `images/` 에 넣고 `cover` 경로를 적습니다.
+
+## 4) 문의 접수 연결
+
+`js/config.js` 의 `contact` 부분만 고치면 됩니다.
+지금은 `mode: "pending"` (자동 접수 없음, 메일 보내기·내용 복사만 동작) 상태입니다.
+자세한 절차는 `NA_RUN_AI_홈페이지_운영매뉴얼.md` 의 「문의 폼 연결」을 보세요.
+
+## 5) 지켜야 할 것
+
+- 비밀번호·API 키·주민번호 같은 개인정보를 이 폴더에 넣지 마세요. (모두 공개됩니다)
+- 확인되지 않은 ISBN·출간일·가격·구매 링크를 적지 마세요.
+- 책 값이나 판매 상태가 바뀌면 `books.json` 만 고치면 됩니다.

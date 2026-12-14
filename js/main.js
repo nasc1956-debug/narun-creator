@@ -261,9 +261,8 @@
     if (mode === "formSubmit" && contact.formAction) {
       if (readyBox) readyBox.hidden = false;
       if (formNote) {
-        formNote.textContent = contact.responseNote
-          ? "접수된 문의는 " + contact.responseNote
-          : "접수 결과는 새 창에서 확인하실 수 있습니다.";
+        formNote.textContent = "‘문의 보내기’를 누르면 접수 결과 화면으로 이동합니다." +
+          (contact.responseNote ? " 접수된 문의는 " + contact.responseNote : "");
       }
     }
 
@@ -311,7 +310,6 @@
         var postfs = document.createElement("form");
         postfs.method = "POST";
         postfs.action = contact.formAction;
-        postfs.target = "_blank";
         postfs.style.display = "none";
         var payload = {
           name: name,
@@ -330,12 +328,8 @@
           postfs.appendChild(input);
         });
         document.body.appendChild(postfs);
+        // 같은 창에서 접수 결과 화면으로 이동합니다. (새 창 방식은 브라우저 팝업 차단에 막힙니다)
         postfs.submit();
-        // 새 창으로 전송이 끝날 시간을 준 뒤 숨은 폼을 지웁니다(바로 지우면 전송이 취소됩니다).
-        setTimeout(function () {
-          if (postfs.parentNode) postfs.parentNode.removeChild(postfs);
-        }, 4000);
-        toast("문의 전송을 마쳤습니다. 새 창의 접수 결과를 확인해 주세요.");
         return;
       }
 

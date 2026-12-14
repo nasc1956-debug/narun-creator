@@ -48,7 +48,7 @@ window.NARUN_CONFIG = {
      ------------------------------------------------------------------ */
   contact: {
     mode: "formSubmit",
-    formAction: "https://formsubmit.co/nasc1956@gmail.com",
+    formAction: "https://formsubmit.co/10407191c04cce17d69d28bbc1d1e156",
     googleFormUrl: "",
     fields: {},
     email: "glassinkorea@daum.net",

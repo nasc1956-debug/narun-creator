@@ -331,7 +331,10 @@
         });
         document.body.appendChild(postfs);
         postfs.submit();
-        postfs.remove();
+        // 새 창으로 전송이 끝날 시간을 준 뒤 숨은 폼을 지웁니다(바로 지우면 전송이 취소됩니다).
+        setTimeout(function () {
+          if (postfs.parentNode) postfs.parentNode.removeChild(postfs);
+        }, 4000);
         toast("문의 전송을 마쳤습니다. 새 창의 접수 결과를 확인해 주세요.");
         return;
       }
@@ -360,7 +363,9 @@
       });
       document.body.appendChild(post);
       post.submit();
-      post.remove();
+      setTimeout(function () {
+        if (post.parentNode) post.parentNode.removeChild(post);
+      }, 4000);
       form.reset();
       syncMailto();
       toast("문의를 전송했습니다. 새 창의 접수 확인 화면을 확인해 주세요.");

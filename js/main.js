@@ -196,6 +196,7 @@
   var contact = CFG.contact || {};
   var form = $("#contactForm");
   var pendingBox = $("#formPending");
+  var readyBox = $("#formReady");
   var googleBox = $("#formGoogle");
   var googleBtn = $("#googleFormBtn");
   var submitBtn = $("#cf-submit");
@@ -256,14 +257,24 @@
       }
     }
 
-    /* 2) Google 설문지로 보내는 상태 */
+    /* 2) FormSubmit 을 거쳐 운영자 이메일로 접수되는 상태 */
+    if (mode === "formSubmit" && contact.formAction) {
+      if (readyBox) readyBox.hidden = false;
+      if (formNote) {
+        formNote.textContent = contact.responseNote
+          ? "접수된 문의는 " + contact.responseNote
+          : "접수 결과는 새 창에서 확인하실 수 있습니다.";
+      }
+    }
+
+    /* 3) Google 설문지로 보내는 상태 */
     if (mode === "googleForm" && contact.googleFormUrl) {
       if (googleBox) googleBox.hidden = false;
       if (googleBtn) googleBtn.href = contact.googleFormUrl;
       form.hidden = true;
     }
 
-    /* 3) Google Form 으로 직접 전송(formResponse) */
+    /* 4) Google Form 으로 직접 전송(formResponse) */
     if (mode === "formAction" && contact.formAction) {
       if (formNote) formNote.textContent = "확인을 누르면 새 창에 구글 설문지의 접수 확인 화면이 열립니다. 그 화면이 보이면 정상 접수된 것입니다.";
     }
@@ -291,6 +302,37 @@
         $$("input, textarea", form).concat(agree ? [agree] : []).forEach(function (el) {
           el.setAttribute("aria-invalid", "false");
         });
+        return;
+      }
+
+      /* FormSubmit(이메일 전달 서비스)로 보내기 */
+      if (mode === "formSubmit" && contact.formAction) {
+        var subjectValue = fieldValue("cf-subject") || "홈페이지 문의";
+        var postfs = document.createElement("form");
+        postfs.method = "POST";
+        postfs.action = contact.formAction;
+        postfs.target = "_blank";
+        postfs.style.display = "none";
+        var payload = {
+          name: name,
+          email: email,
+          "문의 종류": subjectValue,
+          message: message,
+          _subject: "[NA RUN AI 홈페이지 문의] " + subjectValue,
+          _template: "table",
+          _captcha: "false"
+        };
+        Object.keys(payload).forEach(function (key) {
+          var input = document.createElement("input");
+          input.type = "hidden";
+          input.name = key;
+          input.value = payload[key];
+          postfs.appendChild(input);
+        });
+        document.body.appendChild(postfs);
+        postfs.submit();
+        postfs.remove();
+        toast("문의 전송을 마쳤습니다. 새 창의 접수 결과를 확인해 주세요.");
         return;
       }
 

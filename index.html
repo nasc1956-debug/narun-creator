@@ -12,9 +12,9 @@
 <link rel="apple-touch-icon" href="favicon.svg">
 
 <!-- ▼▼ 배포 후 실제 주소로 바꿔 주세요 (tools/set_site_url.py 실행) ▼▼ -->
-<link rel="canonical" href="https://nasc1956-debug.github.io/narunai-creator/">
-<meta property="og:url" content="https://nasc1956-debug.github.io/narunai-creator/">
-<meta property="og:image" content="https://nasc1956-debug.github.io/narunai-creator/images/og-image.jpg">
+<link rel="canonical" href="https://nasc1956-debug.github.io/narun-creator/">
+<meta property="og:url" content="https://nasc1956-debug.github.io/narun-creator/">
+<meta property="og:image" content="https://nasc1956-debug.github.io/narun-creator/images/og-image.jpg">
 <!-- ▲▲ 여기까지 ▲▲ -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NA RUN AI 크리에이터 연구소">
@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NA RUN AI 크리에이터 연구소">
 <meta name="twitter:description" content="그림동화·AI 전문서적 출판, AI 창작, 시니어 디지털 교육">
-<meta name="twitter:image" content="https://nasc1956-debug.github.io/narunai-creator/images/og-image.jpg">
+<meta name="twitter:image" content="https://nasc1956-debug.github.io/narun-creator/images/og-image.jpg">
 
 <link rel="stylesheet" href="css/style.css">
 <script src="js/config.js" defer></script>
@@ -352,6 +352,14 @@
             </p>
           </div>
 
+          <div class="form-pending form-ready" id="formReady" hidden>
+            <p class="pending-title">문의가 운영자 이메일로 접수됩니다.</p>
+            <p>
+              <strong>‘문의 보내기’</strong>를 누르면 새 창에 접수 결과가 열립니다. ‘Thank you’ 화면이 보이면 정상 접수된 것입니다.
+              확인이 어려우시면 <strong>‘메일로 보내기’</strong>로 직접 보내 주셔도 됩니다.
+            </p>
+          </div>
+
           <div class="form-google" id="formGoogle" hidden>
             <p>문의는 구글 설문지로 접수됩니다. 아래 버튼을 눌러 주세요.</p>
             <a class="btn btn-navy" id="googleFormBtn" href="#" target="_blank" rel="noopener">문의 설문지 열기<span class="sr-only"> (새 창)</span></a>
@@ -413,11 +421,12 @@
             <li>수집 항목: 이름, 이메일, 문의 내용</li>
             <li>이용 목적: 문의 답변</li>
             <li>보관 기간: 답변 후 1년 뒤 파기</li>
-            <li>제3자 제공: 하지 않습니다.</li>
+            <li>제3자 제공: 하지 않습니다. (메일 전달을 위해 FormSubmit을 거칩니다)</li>
             <li>거부권: 동의하지 않으실 수 있으며, 이 경우 문의 답변이 어렵습니다.</li>
           </ul>
           <p class="privacy-note">
-            문의가 구글 설문지(Google Forms)로 접수되는 경우, 구글의 개인정보 처리방침이 함께 적용됩니다.
+            문의는 메일 전달 서비스(FormSubmit)를 거쳐 운영자 이메일로 접수됩니다. 이 경우 해당 서비스의 개인정보 처리방침이 함께 적용됩니다.
+            구글 설문지(Google Forms)로 접수하는 방식으로 바꾸면 구글의 개인정보 처리방침이 함께 적용됩니다.
           </p>
         </aside>
       </div>

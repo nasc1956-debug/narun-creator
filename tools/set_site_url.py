@@ -3,17 +3,17 @@
 배포 주소를 한 번에 바꾸는 도우미.
 
 사용 예:
-    python3 tools/set_site_url.py https://내아이디.github.io/narunai-site/
+    python3 tools/set_site_url.py https://내아이디.github.io/새저장소이름/
 
 index.html(canonical·Open Graph), sitemap.xml, robots.txt, js/config.js 안의
-예시 주소(https://example.github.io/narunai-site/)를 한꺼번에 바꿉니다.
+지금 적혀 있는 주소(https://nasc1956-debug.github.io/narun-creator/)를 한꺼번에 바꿉니다.
 바꾼 뒤에는 git add / commit / push 하면 배포에 반영됩니다.
 """
 import re
 import sys
 from pathlib import Path
 
-BASE = "https://example.github.io/narunai-site/"
+BASE = "https://nasc1956-debug.github.io/narun-creator/"
 ROOT = Path(__file__).resolve().parent.parent
 FILES = ["index.html", "sitemap.xml", "robots.txt", "js/config.js", "404.html"]
 
@@ -25,7 +25,7 @@ def main() -> int:
 
     new = sys.argv[1].strip()
     if not re.match(r"^https://[^/\s]+(/[^\s]*)?$", new):
-        print("https:// 로 시작하는 주소를 넣어 주세요. 예: https://hong.github.io/narunai-site/")
+        print("https:// 로 시작하는 주소를 넣어 주세요. 예: https://hong.github.io/narun-creator/")
         return 1
     if not new.endswith("/"):
         new += "/"

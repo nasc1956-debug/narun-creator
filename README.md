@@ -66,7 +66,18 @@ python3 -m http.server 8000
 설문지를 새로 만들었다면 `googleFormUrl` 한 줄만 새 주소로 바꿔 주세요.
 자세한 절차는 `NA_RUN_AI_홈페이지_운영매뉴얼.md` 의 「문의 폼 연결」을 보세요.
 
-## 6) 지켜야 할 것
+## 6) 대표 영상 · QR 코드
+
+첫 화면의 「대표 영상」 영역에 유튜브 영상 2편을 소개하고, 각 카드에 바로가기 버튼과 QR 코드를 붙였습니다.
+
+- 영상 주소·제목·해설: `index.html` 의 `id="videos"` 영역을 직접 고칩니다.
+- 영상 미리보기 사진: `images/video-nakdonggang.jpg`, `images/video-etiquette.jpg`
+- QR 코드 그림: `images/video-qr-nakdonggang.png`, `images/video-qr-etiquette.png`
+  (QR은 `https://www.youtube.com/watch?v=영상주소` 를 그대로 담았습니다. 영상을 바꾸면 QR도 새로 만들어야 합니다.)
+
+영상을 더 올리면 `video-card` 를 한 벌 더 복사해 제목·해설·주소·QR만 바꾸면 됩니다.
+
+## 7) 지켜야 할 것
 
 - 비밀번호·API 키·주민번호 같은 개인정보를 이 폴더에 넣지 마세요. (모두 공개됩니다)
 - 확인되지 않은 ISBN·출간일·가격·구매 링크를 적지 마세요.

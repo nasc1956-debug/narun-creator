@@ -448,13 +448,12 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .video-thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--navy-deep); }
 .video-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .video-badge {
-  position: absolute; left: 12px; bottom: 12px; margin: 0;
-  max-width: calc(100% - 24px);
-  font-size: .76rem; font-weight: 800; line-height: 1.5; letter-spacing: .01em;
-  padding: 6px 12px; border-radius: 999px;
-  background: rgba(13, 24, 41, .86); color: var(--gold-light);
-  border: 1px solid rgba(213, 181, 117, .5);
-  backdrop-filter: blur(4px);
+  display: inline-block; align-self: flex-start;
+  margin: 0 0 10px;
+  font-size: .76rem; font-weight: 800; line-height: 1.5; letter-spacing: .04em;
+  padding: 5px 12px; border-radius: 999px;
+  background: rgba(213, 181, 117, .15); color: var(--gold-light);
+  border: 1px solid rgba(213, 181, 117, .45);
 }
 .video-body {
   padding: clamp(20px, 2.4vw, 28px);
@@ -493,7 +492,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .qr-box img { width: 120px; height: 120px; flex: none; }
 .qr-box p {
-  margin: 0; font-size: .78rem; line-height: 1.5;
+  margin: 0; font-size: .84rem; line-height: 1.5;
   color: var(--ink-soft); font-weight: 700;
 }
 .videos-note {

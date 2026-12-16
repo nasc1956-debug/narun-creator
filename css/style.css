@@ -371,6 +371,28 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .book-qr p { margin: 0; font-size: .78rem; color: var(--ink-soft); line-height: 1.5; }
 .book-qr strong { display: block; color: var(--navy); font-size: .82rem; margin-bottom: 2px; }
+
+/* ---------- 도서관: 홍보 포스터 & 소개글 키트 ---------- */
+.promo-kit {
+  margin-top: 22px; padding: 24px;
+  display: grid; grid-template-columns: 200px 1fr; gap: 24px; align-items: center;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.promo-poster img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; border: 1px solid var(--line);
+}
+.promo-info h3 {
+  margin: 4px 0 10px; font-family: var(--font-serif); font-size: 1.18rem; color: var(--navy);
+}
+.promo-info p { margin: 0 0 14px; font-size: .92rem; color: var(--ink-soft); line-height: 1.7; }
+.promo-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.promo-copy-note { margin: 10px 0 0 !important; font-size: .84rem !important; color: var(--teal) !important; font-weight: 700; min-height: 1.2em; }
+@media (max-width: 720px) {
+  .promo-kit { grid-template-columns: 1fr; }
+  .promo-poster { max-width: 240px; }
+}
 .library-note { margin: 26px 0 0; font-size: .88rem; color: var(--muted); line-height: 1.8; }
 
 /* ---------- 도서관: 유페이퍼 작가 서점 안내 ---------- */

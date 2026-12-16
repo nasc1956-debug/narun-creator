@@ -211,6 +211,36 @@
 
   if (grid) loadBooks();
 
+  /* ---------------- 홍보글 원클릭 복사 ---------------- */
+  var copyPromoBtn = $("#copyPromoBtn");
+  var copyPromoNote = $("#copyPromoNote");
+  if (copyPromoBtn) {
+    copyPromoBtn.addEventListener("click", function () {
+      fetch("assets/NA_RUN_AI_신간홍보글.txt", { cache: "no-cache" })
+        .then(function (r) {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.text();
+        })
+        .then(function (txt) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            return navigator.clipboard.writeText(txt);
+          }
+          var ta = document.createElement("textarea");
+          ta.value = txt;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        })
+        .then(function () {
+          if (copyPromoNote) copyPromoNote.textContent = "신간 홍보글 전체가 복사되었습니다! 카페나 블로그에 바로 붙여 넣으세요.";
+        })
+        .catch(function () {
+          if (copyPromoNote) copyPromoNote.textContent = "자동 복사에 실패했습니다. ‘홍보글(.txt) 저장’ 버튼을 눌러 확인해 주세요.";
+        });
+    });
+  }
+
   /* ---------------- 문의 폼 ---------------- */
   var contact = CFG.contact || {};
   var form = $("#contactForm");

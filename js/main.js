@@ -112,6 +112,14 @@
     if (book.format) meta += '<div><dt>형태</dt><dd>' + esc(book.format) + "</dd></div>";
     if (book.isbn) meta += '<div><dt>ISBN</dt><dd>' + esc(book.isbn) + "</dd></div>";
 
+    var qrHtml = "";
+    if (book.qr) {
+      qrHtml = '<div class="book-qr">' +
+        '<img src="' + esc(book.qr) + '" alt="' + esc(book.title) + ' 판매 페이지 QR 코드" loading="lazy" width="360" height="360">' +
+        '<p><strong>QR로 바로 보기</strong>스마트폰 카메라로 찍으면 판매 페이지로 이동합니다.</p>' +
+        '</div>';
+    }
+
     return '' +
       '<article class="book-card" data-cat="' + esc(book.category) + '">' +
         '<div class="book-cover-wrap">' +
@@ -128,6 +136,7 @@
             (book.statusNote ? '<span class="note">' + esc(book.statusNote) + "</span>" : "") +
           "</p>" +
           '<div class="book-actions">' + links + "</div>" +
+          qrHtml +
         "</div>" +
       "</article>";
   }

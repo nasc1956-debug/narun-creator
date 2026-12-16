@@ -1,13 +1,89 @@
 {
-  "updated": "2026-12-14",
-  "note": "표지·출간일·ISBN·정가는 유페이퍼 판매 페이지와 부크크 등록 기록에서 확인한 값만 실었습니다. 심사 대기 도서는 판매가 시작되면 status와 links를 고쳐 주세요.",
+  "updated": "2026-12-16",
+  "note": "표지·출간일·ISBN·정가·QR코드는 유페이퍼 판매 페이지와 부크크 등록 기록에서 확인한 값만 실었습니다. 신간 승인·판매 링크 개설 시 자동으로 갱신됩니다.",
   "categories": [
-    { "id": "all", "label": "전체" },
-    { "id": "picture", "label": "그림동화" },
-    { "id": "ai", "label": "AI 전문서적" },
-    { "id": "essay", "label": "인생단상·에세이" }
+    {
+      "id": "all",
+      "label": "전체"
+    },
+    {
+      "id": "picture",
+      "label": "그림동화"
+    },
+    {
+      "id": "ai",
+      "label": "AI 전문서적"
+    },
+    {
+      "id": "essay",
+      "label": "인생단상·에세이"
+    }
   ],
   "books": [
+    {
+      "id": "studio",
+      "title": "AI와 함께 만드는 나만의 1인 창작 스튜디오",
+      "subtitle": "글·이미지·영상·음악·출판까지 완성하는 나만의 창작 시스템",
+      "series": "신간 · 실전 완결판",
+      "category": "ai",
+      "categoryLabel": "AI 전문서적",
+      "author": "별빛길잡이 나승천",
+      "cover": "images/cover-나만의-1인-창작-스튜디오.jpg",
+      "coverAlt": "『AI와 함께 만드는 나만의 1인 창작 스튜디오』 표지 — 딥 틸 바탕에 나침반과 창작 스튜디오 아이콘",
+      "summary": "1인 창작자가 AI와 함께 기획·집필·이미지·영상·음악·웹·출판까지 한 흐름으로 완성하는 7부 28장 + 부록 A~E(254쪽) 실전 가이드입니다. 부록 B와 QR코드를 통해 4대 채널과 실전 프롬프트 50선을 바로 활용할 수 있습니다.",
+      "format": "전자책(EPUB) · 종이책(A5 컬러)",
+      "published": "2026-12-16",
+      "price": "12,900원(전자책) · 22,000원(종이책)",
+      "pages": "254쪽",
+      "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
+      "status": "pending",
+      "statusLabel": "유페이퍼 승인 대기 · 제휴 4사 신청 완료",
+      "statusNote": "부크크 종이책 22,000원 · 수정본 완비(재제출 순번 대기 · 도서번호 733854)",
+      "links": [
+        {
+          "label": "유페이퍼 페이지 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1235684"
+        }
+      ],
+      "qr": "images/qr-studio.png",
+      "tags": [
+        "AI 창작",
+        "1인 스튜디오",
+        "출판 자동화"
+      ]
+    },
+    {
+      "id": "malhanmadi",
+      "title": "말 한마디로 책이 되다",
+      "subtitle": "2027년 새로운 트렌드 · AI 에이전트 시대의 시작",
+      "series": "신간 · 출간 예정",
+      "category": "ai",
+      "categoryLabel": "AI 전문서적",
+      "author": "별빛길잡이 나승천",
+      "cover": "images/cover-말-한마디로-책이-되다.jpg",
+      "coverAlt": "『말 한마디로 책이 되다』 표지 — 2027년 새로운 트렌드, AI 에이전트 시대의 시작",
+      "summary": "시니어 작가가 AI 개인비서와 말 한마디로 소통하며 전자책·종이책·홈페이지·출판 도우미 웹앱까지 완성한 생생한 실전 기록입니다. 부록 B에 「나런 출판 도우미」 웹앱 QR코드와 사용법을 담았습니다.",
+      "format": "전자책(EPUB) · 종이책(A5 흑백)",
+      "published": "2026-12-17 (등록 예정)",
+      "price": "9,900원(전자책) · 14,000원(종이책)",
+      "pages": "118쪽",
+      "isbn": "등록 후 발급 예정 (U캐쉬 준비 완료)",
+      "status": "pending",
+      "statusLabel": "12/17 유페이퍼 등록 예약 완료",
+      "statusNote": "부록 「나런 출판 도우미」 웹앱(pub-helper) 연동 · 종이책 14,000원 준비 완료",
+      "links": [
+        {
+          "label": "나런 출판 도우미 웹앱",
+          "url": "https://nasc1956-debug.github.io/narun-creator/pub-helper/"
+        }
+      ],
+      "qr": "images/qr-pub-helper.png",
+      "tags": [
+        "2027 트렌드",
+        "AI 에이전트",
+        "출판 실전기"
+      ]
+    },
     {
       "id": "malman",
       "title": "말만 하세요, AI가 다녀올게요",
@@ -22,15 +98,23 @@
       "format": "전자책(EPUB)",
       "published": "2026-12-13",
       "price": "9,900원",
-      "pages": "108쪽",
-      "isbn": "발급 신청 중 (유페이퍼 대행)",
+      "pages": "154쪽(개정 업그레이드)",
+      "isbn": "9791144463523",
       "status": "sale",
-      "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 9,700원 · 심사 요청(2026-12-13) · 도서번호 729394",
+      "statusLabel": "유페이퍼 판매 중 (154쪽 개정본 재검수)",
+      "statusNote": "부크크 종이책 154쪽 · 13,000원 확정(재제출 순번 대기 · 도서번호 729394)",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1234951" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1234951"
+        }
       ],
-      "tags": ["AI 에이전트", "개인비서", "시니어 디지털"]
+      "tags": [
+        "AI 에이전트",
+        "개인비서",
+        "시니어 디지털"
+      ],
+      "qr": "images/qr-malman.png"
     },
     {
       "id": "kingchobo",
@@ -47,12 +131,16 @@
       "published": "2026-12-12",
       "price": "9,900원",
       "pages": "121쪽(전자책) · 118쪽(종이책)",
-      "isbn": "발급 승인 대기",
+      "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
       "status": "pending",
-      "statusLabel": "유페이퍼 승인 대기",
-      "statusNote": "부크크 종이책 10,200원 · 심사 요청(2026-12-13) · 도서번호 729399",
+      "statusLabel": "유페이퍼 승인 대기 · 제휴 4사 신청 완료",
+      "statusNote": "부크크 종이책 10,200원 · 신간 순번 대기(도서번호 729399)",
       "links": [],
-      "tags": ["AI 에이전트", "업무 자동화", "프롬프트"]
+      "tags": [
+        "AI 에이전트",
+        "업무 자동화",
+        "프롬프트"
+      ]
     },
     {
       "id": "love",
@@ -69,12 +157,16 @@
       "published": "2026-12-13",
       "price": "9,900원",
       "pages": "189쪽(전자책) · 188쪽(종이책)",
-      "isbn": "발급 승인 대기",
+      "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
       "status": "pending",
-      "statusLabel": "유페이퍼 승인 대기",
-      "statusNote": "부크크 종이책 13,800원 · 심사 요청(2026-12-13) · 도서번호 729387",
+      "statusLabel": "유페이퍼 승인 대기 (수정본 재검수)",
+      "statusNote": "부크크 종이책 188쪽 · 13,800원 · 수정본 심사 요청 중(도서번호 729387)",
       "links": [],
-      "tags": ["에세이", "부부·가족", "인생 성찰"]
+      "tags": [
+        "에세이",
+        "부부·가족",
+        "인생 성찰"
+      ]
     },
     {
       "id": "baram",
@@ -94,11 +186,19 @@
       "isbn": "9791173977206",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729436",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1191426" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1191426"
+        }
       ],
-      "tags": ["그림동화", "자연", "감정"]
+      "tags": [
+        "그림동화",
+        "자연",
+        "감정"
+      ],
+      "qr": "images/qr-baram.png"
     },
     {
       "id": "gureum",
@@ -118,11 +218,19 @@
       "isbn": "9791173977756",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729433",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1191658" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1191658"
+        }
       ],
-      "tags": ["그림동화", "자연", "한글·영문"]
+      "tags": [
+        "그림동화",
+        "자연",
+        "한글·영문"
+      ],
+      "qr": "images/qr-gureum.png"
     },
     {
       "id": "norae",
@@ -142,11 +250,19 @@
       "isbn": "9791173977763",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,200원 · 심사 요청(2026-12-13) · 도서번호 729431",
+      "statusNote": "부크크 종이책 8,200원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1191664" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1191664"
+        }
       ],
-      "tags": ["그림동화", "숲", "우정"]
+      "tags": [
+        "그림동화",
+        "숲",
+        "우정"
+      ],
+      "qr": "images/qr-norae.png"
     },
     {
       "id": "yuna-meet",
@@ -166,11 +282,19 @@
       "isbn": "9791173977862",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729430",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1191665" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1191665"
+        }
       ],
-      "tags": ["그림동화", "AI", "우정"]
+      "tags": [
+        "그림동화",
+        "AI",
+        "우정"
+      ],
+      "qr": "images/qr-yuna-meet.png"
     },
     {
       "id": "yuna-day",
@@ -190,11 +314,19 @@
       "isbn": "9791173977848",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729494",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1191669" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1191669"
+        }
       ],
-      "tags": ["그림동화", "AI", "가족"]
+      "tags": [
+        "그림동화",
+        "AI",
+        "가족"
+      ],
+      "qr": "images/qr-yuna-day.png"
     },
     {
       "id": "kachi",
@@ -214,11 +346,19 @@
       "isbn": "9791174200716",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729452",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1192545" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1192545"
+        }
       ],
-      "tags": ["그림동화", "사계절", "활동지"]
+      "tags": [
+        "그림동화",
+        "사계절",
+        "활동지"
+      ],
+      "qr": "images/qr-kachi.png"
     },
     {
       "id": "mini",
@@ -238,11 +378,19 @@
       "isbn": "9791174200976",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729438",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1192567" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1192567"
+        }
       ],
-      "tags": ["그림동화", "AI", "우정"]
+      "tags": [
+        "그림동화",
+        "AI",
+        "우정"
+      ],
+      "qr": "images/qr-mini.png"
     },
     {
       "id": "daecheon",
@@ -262,11 +410,19 @@
       "isbn": "9791174200839",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729442",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1192559" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1192559"
+        }
       ],
-      "tags": ["그림동화", "여름", "가족"]
+      "tags": [
+        "그림동화",
+        "여름",
+        "가족"
+      ],
+      "qr": "images/qr-daecheon.png"
     },
     {
       "id": "halabeoji",
@@ -286,11 +442,19 @@
       "isbn": "9791174201355",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "부크크 종이책 8,100원 · 심사 요청(2026-12-13) · 도서번호 729439",
+      "statusNote": "부크크 종이책 8,100원 · 신간 출간 후 재신청 예정",
       "links": [
-        { "label": "유페이퍼에서 보기", "url": "https://glassinkorea.upaper.kr/content/1192563" }
+        {
+          "label": "유페이퍼에서 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1192563"
+        }
       ],
-      "tags": ["그림동화", "가족", "숲"]
+      "tags": [
+        "그림동화",
+        "가족",
+        "숲"
+      ],
+      "qr": "images/qr-halabeoji.png"
     }
   ]
 }

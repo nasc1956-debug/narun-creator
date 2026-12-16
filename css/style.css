@@ -360,6 +360,17 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   background: rgba(20, 36, 64, .06); color: var(--muted); border: 1px dashed var(--line-strong);
   cursor: default;
 }
+.book-qr {
+  margin-top: 10px; padding: 10px 12px;
+  display: flex; align-items: center; gap: 12px;
+  background: var(--ivory); border: 1px solid var(--line); border-radius: 8px;
+}
+.book-qr img {
+  width: 68px; height: 68px; flex: none;
+  border-radius: 4px; background: var(--white); padding: 3px; border: 1px solid var(--line);
+}
+.book-qr p { margin: 0; font-size: .78rem; color: var(--ink-soft); line-height: 1.5; }
+.book-qr strong { display: block; color: var(--navy); font-size: .82rem; margin-bottom: 2px; }
 .library-note { margin: 26px 0 0; font-size: .88rem; color: var(--muted); line-height: 1.8; }
 
 /* ---------- 도서관: 유페이퍼 작가 서점 안내 ---------- */

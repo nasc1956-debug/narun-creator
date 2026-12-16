@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "표지·출간일·ISBN·정가·QR코드는 유페이퍼 판매 페이지와 부크크 등록 기록에서 확인한 값만 실었습니다. 신간 승인·판매 링크 개설 시 자동으로 갱신됩니다.",
   "categories": [
     {
@@ -56,7 +56,7 @@
       "id": "malhanmadi",
       "title": "말 한마디로 책이 되다",
       "subtitle": "2027년 새로운 트렌드 · AI 에이전트 시대의 시작",
-      "series": "신간 · 출간 예정",
+      "series": "신간 · 2027 트렌드 실전기",
       "category": "ai",
       "categoryLabel": "AI 전문서적",
       "author": "별빛길잡이 나승천",
@@ -64,20 +64,24 @@
       "coverAlt": "『말 한마디로 책이 되다』 표지 — 2027년 새로운 트렌드, AI 에이전트 시대의 시작",
       "summary": "시니어 작가가 AI 개인비서와 말 한마디로 소통하며 전자책·종이책·홈페이지·출판 도우미 웹앱까지 완성한 생생한 실전 기록입니다. 부록 B에 「나런 출판 도우미」 웹앱 QR코드와 사용법을 담았습니다.",
       "format": "전자책(EPUB) · 종이책(A5 흑백)",
-      "published": "2026-12-17 (등록 예정)",
+      "published": "2026-12-17",
       "price": "9,900원(전자책) · 14,000원(종이책)",
       "pages": "118쪽",
-      "isbn": "등록 후 발급 예정 (U캐쉬 준비 완료)",
+      "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
       "status": "pending",
-      "statusLabel": "12/17 유페이퍼 등록 예약 완료",
+      "statusLabel": "유페이퍼 승인 대기 · 제휴 4사 신청 완료",
       "statusNote": "부록 「나런 출판 도우미」 웹앱(pub-helper) 연동 · 종이책 14,000원 준비 완료",
       "links": [
+        {
+          "label": "유페이퍼 페이지 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1235924"
+        },
         {
           "label": "나런 출판 도우미 웹앱",
           "url": "https://nasc1956-debug.github.io/narun-creator/pub-helper/"
         }
       ],
-      "qr": "images/qr-pub-helper.png",
+      "qr": "images/qr-mal-hanmadi.png",
       "tags": [
         "2027 트렌드",
         "AI 에이전트",

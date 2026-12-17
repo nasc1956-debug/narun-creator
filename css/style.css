@@ -437,7 +437,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   margin: 0; font-family: var(--font-serif);
   font-size: clamp(1.1rem, 2.2vw, 1.34rem); color: var(--navy);
 }
-.ebook-guide-lead { margin: 12px 0 0; font-size: .92rem; color: var(--ink-soft); line-height: 1.75; }
+.ebook-guide-lead { margin: 12px 0 0; font-size: .98rem; color: var(--ink-soft); line-height: 1.8; }
 .ebook-guide-grid {
   margin-top: 18px; display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
@@ -449,7 +449,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .ebook-guide-step h4 {
   margin: 0 0 10px; display: flex; align-items: flex-start; gap: 9px;
-  font-size: 1rem; line-height: 1.55; color: var(--navy); font-weight: 700;
+  font-size: 1.04rem; line-height: 1.55; color: var(--navy); font-weight: 700;
 }
 .ebook-guide-num {
   flex: none; width: 24px; height: 24px; margin-top: 1px; border-radius: 50%;
@@ -460,7 +460,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .ebook-guide-step ul { margin: 0; padding: 0; list-style: none; }
 .ebook-guide-step li {
   position: relative; padding-left: 14px; margin-bottom: 10px;
-  font-size: .9rem; color: var(--ink-soft); line-height: 1.75;
+  font-size: .96rem; color: var(--ink-soft); line-height: 1.8;
 }
 .ebook-guide-step li::before {
   content: ""; position: absolute; left: 0; top: .74em;
@@ -471,12 +471,14 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   font-family: inherit; font-size: .95em;
   background: rgba(20, 36, 64, .07); padding: 1px 5px; border-radius: 4px;
 }
-.ebook-guide-foot { margin: 16px 0 0; font-size: .86rem; color: var(--muted); }
+.ebook-guide-foot { margin: 16px 0 0; font-size: .92rem; color: var(--muted); }
 .ebook-guide-foot a { font-weight: 700; }
 @media (max-width: 820px) {
   .ebook-guide { padding: 22px 18px 18px; }
   .ebook-guide-grid { grid-template-columns: 1fr; gap: 12px; }
   .ebook-guide-head { gap: 10px; }
+  .ebook-guide-lead, .ebook-guide-step li { font-size: 1rem; }
+  .ebook-guide-step h4 { font-size: 1.06rem; }
 }
 
 /* ---------- 카드 그리드(스튜디오/교육) ---------- */

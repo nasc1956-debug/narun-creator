@@ -9,7 +9,7 @@ window.NARUN_CONFIG = {
   /* 사이트 기본 정보 ------------------------------------------------ */
   site: {
     name: "NA RUN AI 크리에이터 연구소",
-    owner: "별빛길잡이 러너 나승천",
+    owner: "별빛길잡이 나승천",
     // 배포 주소. 배포 후 tools/set_site_url.py 로 한 번에 바꿀 수 있습니다.
     url: "https://nasc1956-debug.github.io/narun-creator/"
   },

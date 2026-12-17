@@ -162,10 +162,16 @@
       "price": "9,900원",
       "pages": "189쪽(전자책) · 188쪽(종이책)",
       "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
-      "status": "pending",
-      "statusLabel": "유페이퍼 승인 대기 (수정본 재검수)",
-      "statusNote": "부크크 종이책 188쪽 · 13,800원 · 수정본 심사 요청 중(도서번호 729387)",
-      "links": [],
+      "status": "sale",
+      "statusLabel": "유페이퍼 판매 중",
+      "statusNote": "2026-12-17 유페이퍼 판매 개시 · 제휴 4사는 UCI 발급 대기 · 부크크 종이책 188쪽 · 13,800원 · 수정본 재제출 심사요청(도서번호 734395)",
+      "links": [
+        {
+          "label": "유페이퍼 페이지 보기",
+          "url": "https://glassinkorea.upaper.kr/content/1234705"
+        }
+      ],
+      "qr": "images/qr-love.png",
       "tags": [
         "에세이",
         "부부·가족",

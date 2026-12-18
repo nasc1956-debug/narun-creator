@@ -214,7 +214,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
   position: absolute; left: 50%; bottom: -15px; top: auto; transform: translateX(-50%);
   display: inline-flex; align-items: center; gap: 6px;
   background: var(--gold); color: var(--navy-deep);
-  font-size: .82rem; font-weight: 800; letter-spacing: .02em;
+  font-size: .82rem; font-weight: 800; letter-spacing: .02em; white-space: nowrap;
   padding: 8px 14px 8px 12px; border-radius: 999px;
   box-shadow: 0 8px 18px rgba(0, 0, 0, .35);
   z-index: 2;

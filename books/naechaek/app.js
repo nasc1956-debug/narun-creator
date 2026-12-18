@@ -33,6 +33,8 @@
       status.classList.add('status-sale');
     }
     if (notify) notify.hidden = true;
+    var note = card.querySelector('[data-note]');
+    if (note) note.textContent = '판매가 열렸습니다. 아래 버튼으로 바로 구매하실 수 있습니다.';
   }
 
   function init() {

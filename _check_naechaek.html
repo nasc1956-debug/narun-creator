@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>모바일 390px 점검(임시)</title>
+<style>body{margin:0;background:#333;font-family:sans-serif}#wrap{display:flex;gap:16px;padding:10px}iframe{border:2px solid #f0f;background:#fff;flex:none}pre{color:#fff;font-size:12px;margin:4px 0}</style></head>
+<body><div id="wrap">
+<div><div style="color:#fff;font-size:12px">390px iframe A (stores: kmong card)</div><iframe id="fa" width="390" height="844" src="books/naechaek/?v=20261219d"></iframe></div>
+<div><div style="color:#fff;font-size:12px">390px iframe B (store-foot banner)</div><iframe id="fb" width="390" height="844" src="books/naechaek/?v=20261219d"></iframe></div>
+<div><div style="color:#fff;font-size:12px">390px iframe C (footer)</div><iframe id="fc" width="390" height="844" src="books/naechaek/?v=20261219d"></iframe></div>
+</div>
+<script>
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    try {
+      var a=document.getElementById('fa').contentWindow.document;
+      a.querySelector('[data-store="kmong"]').scrollIntoView({block:'start'});
+      var b=document.getElementById('fb').contentWindow.document;
+      b.querySelector('.store-foot').scrollIntoView({block:'center'});
+      var c=document.getElementById('fc').contentWindow.document;
+      c.querySelector('.footer-links').scrollIntoView({block:'center'});
+      window.__chk = {
+        aOverflow: a.documentElement.scrollWidth - a.documentElement.clientWidth,
+        bOverflow: b.documentElement.scrollWidth - b.documentElement.clientWidth,
+        footBtns: Array.from(b.querySelectorAll('.store-foot-actions .btn')).map(function(x){return x.textContent.trim()+' | '+x.getBoundingClientRect().width.toFixed(0)+'x'+x.getBoundingClientRect().height.toFixed(0)}),
+        notifyShown: Array.from(a.querySelectorAll('[data-notify]')).map(function(x){return x.offsetWidth>0})
+      };
+    } catch(e){ window.__chk = {err:String(e)}; }
+  }, 1200);
+});
+</script></body></html>

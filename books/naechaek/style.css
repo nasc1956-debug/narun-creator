@@ -198,7 +198,8 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
   border-radius: 50%; background: var(--gold);
 }
 
-.hero-cover { position: relative; justify-self: center; width: min(100%, 360px); }
+.hero-cover { justify-self: center; width: min(100%, 360px); }
+.hero-cover-box { position: relative; }
 .hero-cover-frame {
   position: relative;
   border-radius: 8px;
@@ -219,7 +220,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
   z-index: 2;
 }
 .hero-cover-caption {
-  margin: 54px 0 0; text-align: center;
+  margin: 28px 0 0; text-align: center;
   font-size: .84rem; color: rgba(245, 241, 232, .75);
 }
 

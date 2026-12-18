@@ -57,20 +57,21 @@ window.NARUN_CONFIG = {
                                   subject: "entry.3333333333", message: "entry.4444444444" }
      ------------------------------------------------------------------ */
   contact: {
-    /* 2026-12-14: 승천 님이 만든 Google 설문지와 연결했습니다.
-       문의 영역이 ‘문의 설문지 열기’ 버튼으로 바뀌고, 응답은 구글 드라이브(설문지 응답)에 쌓입니다.
-       FormSubmit은 활성화가 끝나지 않아 꺼 두었습니다. (시도 기록은 운영매뉴얼 5-3 참고)
+    /* 2026-12-19: 문의 폼을 nasc1956@gmail.com 계정의 2026-12-17 설문지
+       「Na-Run AI 크리에이터 연구소」로 통일했습니다.
+       (formId: 1bwL0cOI1D43D9ClwydRS8HstiuSXX_3hzCVM_8tfmoo — 앞으로 모든 폼·문의는 nasc1956@gmail.com 계정 하나로 통일)
+       문의 영역이 ‘문의 설문지 열기’ 버튼으로 바뀌고, 응답은 같은 계정의 구글 드라이브(설문지 응답 시트)에 쌓입니다.
        설문지를 새로 만들어 주소가 바뀌면 아래 googleFormUrl 한 줄만 고치면 됩니다. */
     mode: "googleForm",
     formAction: "https://formsubmit.co/10407191c04cce17d69d28bbc1d1e156",
     googleFormUrl:
-      "https://docs.google.com/forms/d/e/1FAIpQLSfa5lIkF_vJr4Y8by_L2P8GtSO-_1C5JwQzx26UD5NSXNd0cQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSe4lUDU0k5g4uM4-O88-L2Ix6E1d1zN85hxQAQB95-n0sBOjQ/viewform",
     fields: {},
     email: "glassinkorea@daum.net",
     emailSubject: "[NA RUN AI 연구소] 홈페이지 문의",
     responseNote: "보통 2~3일 안에 답장드립니다.",
     privacyText:
-      "문의 답변을 위해서만 이름·이메일·문의 내용을 사용하며, 문의가 끝난 뒤 1년이 지나면 파기합니다. 제3자에게 제공하지 않습니다."
+      "문의 답변을 위해서만 이름·전화번호·이메일·문의 내용을 사용하며, 문의가 끝난 뒤 1년이 지나면 파기합니다. 제3자에게 제공하지 않습니다."
   },
 
   /* 도서관 안내 문구에 쓰는 최종 확인일 ------------------------------ */

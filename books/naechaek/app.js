@@ -24,7 +24,7 @@
     btn.setAttribute('href', url);
     btn.setAttribute('target', '_blank');
     btn.setAttribute('rel', 'noopener');
-    btn.textContent = (LABEL[id] || '지금 구매하기') + ' →';
+    btn.textContent = LABEL[id] || '지금 구매하기';
     card.classList.remove('is-pending');
     card.classList.add('is-sale');
     if (status) {

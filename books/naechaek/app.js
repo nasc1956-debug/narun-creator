@@ -1,9 +1,12 @@
-/* 『내 책 한 권 내는 법』 랜딩페이지 — 서점 링크 활성화 스크립트 */
+/* 『내 책 한 권 내는 법』 랜딩페이지 — 서점 링크 활성화 · 출시 알림 스크립트 */
 (function () {
   'use strict';
 
   var LINKS = window.NAECHAEK_LINKS || {};
-  var NOTIFY = window.NAECHAEK_NOTIFY_URL || 'https://cafe.naver.com/narunaicreator';
+  var NOTIFY_BOX = window.NAECHAEK_NOTIFY || {};
+  var NOTIFY = NOTIFY_BOX.kakaoOpenChat || window.NAECHAEK_NOTIFY_URL || 'https://open.kakao.com/o/gBLdl51i';
+  var CAFE = NOTIFY_BOX.naverCafe || 'https://cafe.naver.com/narunaicreator';
+  var EMAIL = (NOTIFY_BOX.notifyEmailForm || window.NAECHAEK_EMAIL_FORM_URL || '').trim();
 
   var LABEL = {
     upaper: '유페이퍼에서 구매하기',
@@ -47,6 +50,21 @@
       var notify = card.querySelector('[data-notify]');
       if (notify) {
         notify.href = NOTIFY;
+      }
+    });
+
+    /* 하단 배너 등의 네이버 카페 보조 링크 */
+    Array.prototype.forEach.call(document.querySelectorAll('[data-cafe-link]'), function (a) {
+      a.href = CAFE;
+    });
+
+    /* 이메일 출시 알림 신청(구글 폼) — config.js의 notifyEmailForm에 주소가 들어오면 저절로 나타납니다 */
+    Array.prototype.forEach.call(document.querySelectorAll('[data-notify-email]'), function (a) {
+      if (EMAIL) {
+        a.href = EMAIL;
+        a.hidden = false;
+      } else {
+        a.hidden = true;
       }
     });
   }

@@ -1,5 +1,5 @@
 /* ============================================================
-   『내 책 한 권 내는 법』 랜딩페이지 — 서점 링크 설정
+   『내 책 한 권 내는 법』 랜딩페이지 — 서점 링크 · 출시 알림 설정
    ------------------------------------------------------------
    ★ 판매가 승인되어 주소가 생기면, 아래 따옴표 안에 주소만
      넣고 저장(커밋·푸시)하면 해당 서점 카드의 버튼이
@@ -24,5 +24,23 @@ window.NAECHAEK_LINKS = {
   bookk: ""
 };
 
-/* 출시 알림을 받을 곳 (대기 중인 서점 카드의 '출시 알림 받기' 버튼) */
-window.NAECHAEK_NOTIFY_URL = "https://cafe.naver.com/narunaicreator";
+/* 출시 알림을 받을 곳 (대기 중인 서점 카드의 '출시 알림 받기' 버튼과 하단 알림 배너) */
+window.NAECHAEK_NOTIFY = {
+  /* 카카오톡 독자 알림방(오픈채팅) — 2026-12-19 나승천 님 개설. '출시 알림 받기' 주요 버튼 */
+  kakaoOpenChat: "https://open.kakao.com/o/gBLdl51i",
+
+  /* 네이버 카페 — 보조 안내처 */
+  naverCafe: "https://cafe.naver.com/narunaicreator",
+
+  /* 이메일 출시 알림 신청(구글 폼) — 2026-12-19 개설·공개.
+     제목: NA RUN AI · 『내 책 한 권 내는 법』 출시 알림 신청
+     formId: 1OA7BHpqvuliJWNKmYfN-J4h1DHPuUnTIK5TPcuTrM_Q
+     응답자 링크를 바꿀 때는 아래 값만 고치면 카드·하단 배너의
+     「이메일 출시 알림 신청 →」 버튼이 저절로 따라갑니다.
+     빈 문자열로 두면 버튼이 숨겨집니다. */
+  notifyEmailForm: "https://docs.google.com/forms/d/e/1FAIpQLSeqQ8-i34dunw0sHlcTsMuSKJtkTeAgwnlDx1IFhpRbfDowwQ/viewform"
+};
+
+/* 예전 이름(다른 스크립트 호환용) — 카톡 독자 알림방을 가리킵니다. */
+window.NAECHAEK_NOTIFY_URL = window.NAECHAEK_NOTIFY.kakaoOpenChat;
+window.NAECHAEK_EMAIL_FORM_URL = window.NAECHAEK_NOTIFY.notifyEmailForm;

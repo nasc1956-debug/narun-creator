@@ -458,8 +458,10 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
   background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 16px 20px; font-size: .92rem; color: var(--ink-soft);
 }
-.store-foot p { margin: 0; }
+.store-foot p { margin: 0; flex: 1 1 320px; }
 .store-foot strong { color: var(--navy); }
+.store-foot-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.store-foot-actions .btn { white-space: nowrap; }
 
 /* ---------- 시니어 독자 열람 팁 ---------- */
 .tips-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -583,6 +585,8 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
   .cta-band .cta-actions { flex-direction: column; }
   .cta-band .cta-actions .btn { width: 100%; }
   .store-foot { flex-direction: column; align-items: stretch; }
+  .store-foot p { flex: none; }
+  .store-foot-actions { flex-direction: column; }
   .store-foot .btn { width: 100%; }
 
   .mobile-cta {

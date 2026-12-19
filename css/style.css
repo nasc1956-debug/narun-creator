@@ -800,3 +800,49 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .site-header, .nav-toggle, .hero-bg, .toast, .form-actions { display: none !important; }
   body { color: #000; }
 }
+
+/* ---------- 도서관: 신간 5권 전용 페이지 바로가기 (2026-12-19) ---------- */
+.book-link-landing { background: var(--gold); color: var(--navy-deep); }
+.book-link-landing:hover { background: var(--gold-light); color: var(--navy-deep); }
+
+.landing-strip {
+  margin-top: 18px; padding: 20px 22px;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.landing-strip-title {
+  margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px;
+  font-family: var(--font-serif); font-size: 1.02rem; font-weight: 700; color: var(--navy);
+}
+.landing-strip-title span { font-family: var(--font-sans); font-weight: 500; font-size: .84rem; color: var(--muted); }
+.landing-strip-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px;
+}
+.landing-strip-list a {
+  display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%;
+  padding: 12px 10px 10px; text-align: center; text-decoration: none;
+  background: var(--ivory); border: 1px solid var(--line); border-radius: 10px; color: var(--navy);
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.landing-strip-list a:hover {
+  transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--gold); color: var(--navy);
+}
+.landing-strip-list img {
+  width: 86px; height: auto; aspect-ratio: 700 / 1000; object-fit: cover;
+  border-radius: 4px; box-shadow: 0 4px 12px rgba(13, 24, 41, .22);
+}
+.landing-strip-list strong { display: block; font-size: .84rem; line-height: 1.4; word-break: keep-all; }
+.landing-strip-list em { display: block; margin-top: 4px; font-style: normal; font-size: .74rem; font-weight: 700; color: var(--gold-deep); }
+
+@media (max-width: 900px) {
+  .landing-strip-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .landing-strip { padding: 16px 14px; }
+  .landing-strip-title { font-size: .95rem; }
+  .landing-strip-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .landing-strip-list li:last-child { grid-column: 1 / -1; }
+  .landing-strip-list li:last-child a { flex-direction: row; text-align: left; gap: 12px; padding: 10px 12px; }
+  .landing-strip-list li:last-child img { width: 58px; flex: none; }
+}

@@ -98,7 +98,11 @@
 
   function bookCard(book) {
     var sale = book.status === "sale";
-    var links = (book.links || []).map(function (l) {
+    /* 전용 랜딩페이지(책 구성·서점별 판매 현황·저자 소개) — books.json 의 landing 값이 있으면 맨 위에 버튼을 붙입니다 */
+    var landing = book.landing
+      ? '<a class="book-link book-link-landing" href="' + esc(book.landing) + '">📖 전용 페이지 보기 <span class="cta-arrow" aria-hidden="true">→</span></a>'
+      : "";
+    var links = landing + (book.links || []).map(function (l) {
       return '<a class="book-link" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
         esc(l.label) + '<span class="sr-only"> (새 창)</span></a>';
     }).join("");

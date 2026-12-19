@@ -52,6 +52,12 @@
       setTimeout(function () {
         try {
           var doc = fr.contentDocument, win = fr.contentWindow;
+          if (!doc.getElementById('chk-hide-sb')) {
+            var st = doc.createElement('style');
+            st.id = 'chk-hide-sb';
+            st.textContent = '::-webkit-scrollbar{width:0;height:0}html{scrollbar-width:none}';
+            doc.head.appendChild(st);
+          }
           if (mode === 'audit') {
             var vw = 390;
             var de = doc.documentElement;

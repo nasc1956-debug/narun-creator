@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>임시 390px 점검 — 제작사업 (검증 후 삭제)</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  .lbl { font-size: 12px; font-weight: 700; text-align: center; margin-bottom: 4px; color: #1b2333; }
+  iframe { border: 0; background: #fff; display: block; }
+  #out { background: #fff; margin: 8px; padding: 8px; font-size: 13px; white-space: pre-wrap; font-family: monospace; }
+  body.audit .wrap { position: absolute; left: -9999px; top: 0; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<pre id="out"></pre>
+<script>
+(function () {
+  "use strict";
+  var q = new URLSearchParams(location.search);
+  var audit = q.get('audit') === '1';
+  var root = document.getElementById('root');
+  var out = document.getElementById('out');
+
+  function mkFrame(src, w, h, label) {
+    var wrap = document.createElement('div');
+    wrap.className = 'wrap';
+    var lbl = document.createElement('div');
+    lbl.className = 'lbl';
+    lbl.textContent = label;
+    wrap.appendChild(lbl);
+    var fr = document.createElement('iframe');
+    fr.setAttribute('aria-hidden', 'true');
+    fr.tabIndex = -1;
+    fr.style.width = w + 'px';
+    fr.style.height = h + 'px';
+    fr.src = src;
+    wrap.appendChild(fr);
+    root.appendChild(wrap);
+    return fr;
+  }
+
+  if (audit) {
+    document.body.classList.add('audit');
+    var widths = [390, 560, 760, 830, 900, 1024, 1280];
+    var jobs = [];
+    widths.forEach(function (w) {
+      jobs.push({ id: 'home', src: './?chk=' + Date.now(), w: w, h: 900 });
+      jobs.push({ id: 'web', src: './services/web/?chk=' + Date.now(), w: w, h: 900 });
+    });
+    var done = 0, lines = [];
+    jobs.forEach(function (j) {
+      var fr = mkFrame(j.src, j.w, j.h, j.id + ' ' + j.w);
+      fr.addEventListener('load', function () {
+        setTimeout(function () {
+          try {
+            var doc = fr.contentDocument, win = fr.contentWindow;
+            var sw = doc.documentElement.scrollWidth;
+            var hdr = doc.querySelector('.header-inner');
+            var nav = doc.querySelector('.primary-nav ul');
+            var navR = Math.round(nav.getBoundingClientRect().right);
+            var navH = Math.round(nav.getBoundingClientRect().height);
+            var brandR = Math.round(doc.querySelector('.brand').getBoundingClientRect().right);
+            var toggleDisplay = doc.querySelector('.nav-toggle') ? win.getComputedStyle(doc.querySelector('.nav-toggle')).display : 'n/a';
+            lines.push(j.id + ' @' + j.w + ' innerWidth=' + win.innerWidth + ' scrollWidth=' + sw +
+              ' overflow=' + (sw > win.innerWidth) + ' hdrH=' + Math.round(hdr.getBoundingClientRect().height) +
+              ' navRight=' + navR + ' navH=' + navH + ' brandRight=' + brandR + ' toggle=' + toggleDisplay);
+          } catch (e) { lines.push(j.id + '@' + j.w + ' ERR ' + e.message); }
+          done++;
+          out.textContent = lines.join('\n');
+          if (done === jobs.length) document.title = 'audit done ' + done;
+        }, 1200);
+      });
+    });
+    return;
+  }
+
+  /* 단일 iframe 캡처 모드 */
+  var p = q.get('p') || 'home';
+  var w = parseInt(q.get('w') || '390', 10);
+  var h = parseInt(q.get('h') || '900', 10);
+  var anchor = q.get('anchor') || '';
+  var full = q.get('full') === '1';
+  var clean = q.get('clean') === '1';
+  var src = (p === 'web' ? './services/web/' : './') + '?chk=' + Date.now();
+  if (clean) { document.querySelectorAll('.lbl').forEach(function (e) { e.remove(); }); }
+  var fr = mkFrame(src, w, h, p + ' · ' + w + 'px');
+  if (clean) { var l = root.querySelector('.lbl'); if (l) l.remove(); }
+  fr.addEventListener('load', function () {
+    setTimeout(function () {
+      try {
+        var doc = fr.contentDocument, win = fr.contentWindow;
+        if (!doc.getElementById('chk-hide-sb')) {
+          var st = doc.createElement('style');
+          st.id = 'chk-hide-sb';
+          st.textContent = '::-webkit-scrollbar{width:0;height:0}html{scrollbar-width:none}';
+          (doc.head || doc.documentElement).appendChild(st);
+        }
+        doc.documentElement.style.scrollBehavior = 'auto';
+        if (anchor) {
+          var el = doc.getElementById(anchor);
+          if (el) win.scrollTo(0, el.getBoundingClientRect().top + win.scrollY);
+        }
+        if (full) {
+          var target = anchor ? doc.getElementById(anchor) : null;
+          var hh = target ? Math.ceil(target.getBoundingClientRect().height) : doc.body.scrollHeight;
+          fr.style.height = hh + 'px';
+          if (anchor && target) win.scrollTo(0, target.getBoundingClientRect().top + win.scrollY);
+        }
+        setTimeout(function () {
+          document.title = 'ready ' + p + ' w=' + w + ' ifrH=' + fr.style.height + ' docW=' + doc.documentElement.scrollWidth + ' innerW=' + win.innerWidth;
+        }, 900);
+      } catch (e) { out.textContent = 'ERR ' + e.message; document.title = 'err'; }
+    }, 500);
+  });
+})();
+</script>
+</body>
+</html>

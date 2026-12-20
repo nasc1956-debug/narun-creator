@@ -416,7 +416,7 @@ em { font-style: normal; }
 .cta-band p { color: rgba(245, 241, 232, .9); }
 .cta-band-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 .cta-band-note { margin: 18px 0 0; font-size: .86rem; color: rgba(245, 241, 232, .72); }
-.cta-band-note a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.cta-band-note a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .cta-band-note a:hover { color: var(--gold); }
 
 /* ---------- 푸터 ---------- */
@@ -461,6 +461,7 @@ em { font-style: normal; }
 
 @media (max-width: 640px) {
   body { font-size: 16px; }
+  .br-wide { display: none; }
   .container, .header-inner, .hero-inner { width: calc(100% - 32px); }
   .hero h1 { font-size: clamp(1.72rem, 7.8vw, 2.25rem); }
   .hero-actions .btn { width: 100%; }

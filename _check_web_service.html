@@ -77,6 +77,7 @@
   }
 
   /* 단일 iframe 캡처 모드 */
+  setTimeout(function () {
   var p = q.get('p') || 'home';
   var w = parseInt(q.get('w') || '390', 10);
   var h = parseInt(q.get('h') || '900', 10);
@@ -114,6 +115,7 @@
       } catch (e) { out.textContent = 'ERR ' + e.message; document.title = 'err'; }
     }, 500);
   });
+  }, 1800);
 })();
 </script>
 </body>

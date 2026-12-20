@@ -927,6 +927,33 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .web-plan-price small { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; color: rgba(245, 241, 232, .76); margin-left: 2px; }
 .web-footnote { margin: 12px 0 0; font-size: .82rem; color: var(--muted); line-height: 1.75; }
 
+/* 다국어 해외 홍보 패키지 (2026-12-21) */
+.web-h3-lang {
+  display: inline-block; margin-left: 6px; padding: 2px 10px; border-radius: 999px;
+  font-family: var(--font-sans); font-size: .72rem; font-weight: 700; letter-spacing: 0;
+  color: var(--gold-deep); background: rgba(213, 181, 117, .16); border: 1px solid rgba(213, 181, 117, .5);
+  vertical-align: middle;
+}
+.web-subdesc { margin: -4px 0 12px; font-size: .88rem; color: var(--ink-soft); line-height: 1.7; }
+.web-plan.is-global { border-color: rgba(213, 181, 117, .55); }
+.web-plan.is-global .web-plan-num { background: rgba(213, 181, 117, .22); color: var(--navy); }
+.web-plan-list { list-style: none; margin: 0 0 13px; padding: 0; display: grid; gap: 5px; }
+.web-plan-list li { position: relative; padding-left: 15px; font-size: .82rem; color: var(--ink-soft); line-height: 1.55; }
+.web-plan-list li::before { content: ""; position: absolute; left: 0; top: .68em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+.web-plan-scope {
+  margin: 0 0 10px; padding: 5px 9px; border-radius: 7px;
+  font-size: .76rem; font-weight: 700; color: var(--gold-deep);
+  background: rgba(213, 181, 117, .14); border: 1px dashed rgba(213, 181, 117, .7);
+}
+.web-legal-box {
+  margin: 12px 0 0; padding: 13px 16px; border-radius: var(--radius-sm);
+  background: rgba(20, 36, 64, .05); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+  font-size: .84rem; color: var(--ink-soft); line-height: 1.72;
+}
+.web-legal-box strong { color: var(--navy); }
+.web-global-actions { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.web-global-actions .btn { flex: none; }
+
 .web-portfolio {
   list-style: none; margin: 0; padding: 0;
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
@@ -971,4 +998,6 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .web-cta { padding: 20px 18px; }
   .web-cta-actions { width: 100%; }
   .web-cta-actions .btn { width: 100%; }
+  .web-global-actions .btn { width: 100%; }
+  .web-h3-lang { font-size: .68rem; }
 }

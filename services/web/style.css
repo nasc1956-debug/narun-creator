@@ -356,6 +356,36 @@ em { font-style: normal; }
 }
 .pricing-note strong { color: var(--navy); }
 
+/* ---------- 다국어 해외 홍보 패키지 (2026-12-21) ---------- */
+.pricing-subhead {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;
+  margin: clamp(36px, 4.5vw, 52px) 0 6px;
+  padding-top: clamp(26px, 3.4vw, 38px); border-top: 1px solid var(--line);
+  font-family: var(--font-serif); font-size: clamp(1.3rem, 2.5vw, 1.65rem); color: var(--navy);
+}
+.pricing-subhead-lang {
+  display: inline-block; padding: 3px 12px; border-radius: 999px;
+  font-family: var(--font-sans); font-size: .76rem; font-weight: 700;
+  color: var(--gold-deep); background: rgba(213, 181, 117, .16);
+  border: 1px solid rgba(213, 181, 117, .5); letter-spacing: 0;
+}
+.pricing-subdesc { margin: 0 0 16px; font-size: .93rem; color: var(--ink-soft); line-height: 1.75; }
+.plan-card.is-global { border-color: rgba(213, 181, 117, .55); }
+.plan-card.is-global .plan-tag { background: rgba(213, 181, 117, .22); color: var(--navy); }
+.plan-scope {
+  margin: 12px 0 0; padding: 6px 10px; border-radius: 8px;
+  font-size: .8rem; font-weight: 700; color: var(--gold-deep);
+  background: rgba(213, 181, 117, .14); border: 1px dashed rgba(213, 181, 117, .7);
+}
+.legal-scope-box {
+  margin: 16px 0 0; padding: 15px 18px; border-radius: var(--radius-sm);
+  background: rgba(20, 36, 64, .05); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+  font-size: .88rem; color: var(--ink-soft); line-height: 1.75;
+}
+.legal-scope-box strong { color: var(--navy); }
+.global-cta { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.global-cta .btn { flex: none; }
+
 /* ---------- 진행 과정 ---------- */
 .process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .process-step {
@@ -441,6 +471,7 @@ em { font-style: normal; }
   .hero-visual { max-width: 520px; }
   .pricing-grid { grid-template-columns: 1fr; }
   .plan-sub { min-height: 0; }
+  .pricing-subhead { padding-top: 24px; }
   .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-inner { grid-template-columns: 1fr; }
 }
@@ -472,6 +503,7 @@ em { font-style: normal; }
   .strength-card { padding: 20px 16px; gap: 12px; }
   .strength-num { width: 40px; height: 40px; font-size: 1.1rem; }
   .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .global-cta .btn { width: 100%; }
   .portfolio-body { padding: 12px 12px 14px; }
   .portfolio-body strong { font-size: .88rem; }
   .portfolio-body span { font-size: .78rem; }

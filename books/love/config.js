@@ -9,9 +9,9 @@
    ★ 수정 대상: 2026-12-19 기준 (books.json · 출판 심사 추적 notes.md)
    ============================================================ */
 window.BOOK_LINKS = {
-  upaper: "https://glassinkorea.upaper.kr/content/1234705"
-  kmong: ""
-  ppl: ""
+  upaper: "https://glassinkorea.upaper.kr/content/1234705",
+  kmong: "",
+  ppl: "",
   bookk: ""
 };
 

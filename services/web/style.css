@@ -445,7 +445,7 @@ em { font-style: normal; }
   .footer-inner { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 900px) {
   .nav-toggle { display: flex; }
   .primary-nav {
     position: absolute; top: 100%; left: 0; right: 0;

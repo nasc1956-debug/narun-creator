@@ -739,7 +739,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .footer-inner { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 820px) {
+@media (max-width: 900px) {
   .nav-toggle { display: flex; }
   .primary-nav {
     position: absolute; top: 100%; left: 0; right: 0;
@@ -754,7 +754,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .hero-inner { padding-top: 52px; }
 }
 
-@media (max-width: 1080px) and (min-width: 821px) {
+@media (max-width: 1080px) and (min-width: 901px) {
   /* 메뉴가 8개가 되어 좌우 여백을 줄입니다 (2026-12-20 '제작 의뢰' 추가) */
   .primary-nav a { padding: 10px 7px; font-size: .86rem; }
   .brand-text span { font-size: .76rem; }

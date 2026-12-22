@@ -993,6 +993,25 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .web-ribbon-mark { margin-right: 7px; color: var(--navy); }
 .web-ribbon-sub { font-weight: 700; color: var(--navy); }
+.web-ribbon-link { color: var(--navy-deep); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.web-ribbon-link:hover { color: var(--navy); }
+
+/* 크몽 안전결제 판매 중 안내 (2026-12-22 #957385 승인) */
+.web-kmong {
+  margin: -8px 0 clamp(18px, 2.4vw, 26px); padding: 13px 16px; border-radius: var(--radius-sm);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  background: var(--white); border: 1px solid rgba(20, 36, 64, .28); border-left: 4px solid var(--navy);
+  font-size: .88rem; color: var(--ink-soft); line-height: 1.6;
+}
+.web-kmong-badge {
+  flex: none; display: inline-block; padding: 3px 11px; border-radius: 999px;
+  background: var(--navy); color: var(--gold-light);
+  font-size: .76rem; font-weight: 800; letter-spacing: .02em;
+}
+.web-kmong-title { font-weight: 800; color: var(--navy); }
+.web-kmong-plans { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .82rem; color: var(--ink-soft); }
+.web-kmong-plans span { white-space: nowrap; }
+.web-kmong .btn { margin-left: auto; flex: none; }
 .web-addon {
   margin: 14px 0 0; padding: 13px 16px; border-radius: var(--radius-sm);
   background: var(--white); border: 1px solid rgba(213, 181, 117, .6); border-left: 4px solid var(--gold);
@@ -1023,5 +1042,6 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .web-cta-actions { width: 100%; }
   .web-cta-actions .btn { width: 100%; }
   .web-global-actions .btn { width: 100%; }
+  .web-kmong .btn { margin-left: 0; width: 100%; }
   .web-h3-lang { font-size: .68rem; }
 }

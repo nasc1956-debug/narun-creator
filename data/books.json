@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "note": "표지·출간일·ISBN·정가·QR코드는 유페이퍼 판매 페이지와 부크크 등록 기록에서 확인한 값만 실었습니다. 신간 승인·판매 링크 개설 시 자동으로 갱신됩니다.",
   "categories": [
     {
@@ -138,15 +138,19 @@
       "published": "2026-12-12",
       "price": "9,900원",
       "pages": "122쪽(2026-12-18 개정판)",
-      "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
+      "isbn": "9791144469266",
       "status": "sale",
-      "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "2026-12-18 유페이퍼 판매 개시 · 제휴 4사는 UCI 발급 대기 · 부크크 종이책 122쪽(2026-12-18 개정판) 재제출 대기 · 교보문고 퍼플 9,900원 검수 대기",
+      "statusLabel": "유페이퍼 · 교보eBook 판매 중",
+      "statusNote": "2026-12-22 교보문고 eBook 판매 개시(9,900원 · ISBN 9791144469266) · 2026-12-18 유페이퍼 판매 개시 · 예스24·알라딘·리디북스 제휴는 요청 대기 중 · UCI 승인 대기 · 부크크 종이책 122쪽(2026-12-18 개정판) 재제출 대기 · 교보문고 퍼플 9,900원 검수 대기",
       "landing": "books/wangchobo/",
       "links": [
         {
           "label": "유페이퍼에서 보기",
           "url": "https://glassinkorea.upaper.kr/content/1234696"
+        },
+        {
+          "label": "교보eBook에서 보기",
+          "url": "https://ebook-product.kyobobook.co.kr/ebook/E000013987828"
         }
       ],
       "tags": [

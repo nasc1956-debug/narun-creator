@@ -11,6 +11,9 @@
 window.BOOK_LINKS = {
   upaper: "https://glassinkorea.upaper.kr/content/1234696",
   kmong: "",
+  /* 교보문고 eBook(전자책) — 2026-12-22 판매 개시 · 9,900원 · ISBN 9791144469266.
+     종이책 퍼플(ppl)과는 다른 카드입니다. ppl은 검수 대기 중이라 계속 비워 둡니다. */
+  kyoboEbook: "https://ebook-product.kyobobook.co.kr/ebook/E000013987828",
   ppl: "",
   bookk: ""
 };

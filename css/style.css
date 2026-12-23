@@ -1027,12 +1027,53 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .web-portfolio-more { margin: -4px 0 12px; font-size: .86rem; font-weight: 700; }
 .web-portfolio-more a { color: var(--gold-deep); text-decoration: underline; text-underline-offset: 3px; }
 
+/* 대표 제작 사례 · M PRO 요약 카드 (2026-12-23) */
+.web-mpro {
+  margin: clamp(26px, 3.4vw, 38px) 0 0; padding: 18px;
+  background:
+    radial-gradient(circle at 92% 4%, rgba(213, 181, 117, .2), transparent 46%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+  border: 1px solid rgba(213, 181, 117, .5); border-radius: var(--radius);
+  color: var(--ivory); box-shadow: var(--shadow-md);
+}
+.web-mpro-kicker { margin: 0 0 12px; font-size: .74rem; font-weight: 800; letter-spacing: .2em; color: var(--gold); }
+.web-mpro-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 20px; align-items: center; }
+.web-mpro-thumb {
+  display: block; position: relative; overflow: hidden; border-radius: 12px;
+  border: 1px solid rgba(213, 181, 117, .45); background: var(--navy-deep);
+  text-decoration: none; box-shadow: 0 16px 36px rgba(0, 0, 0, .35);
+}
+.web-mpro-thumb img { display: block; width: 100%; height: auto; transition: transform .35s ease; }
+.web-mpro-thumb:hover img { transform: scale(1.03); }
+.web-mpro-thumb-cap {
+  position: absolute; right: 10px; bottom: 10px; padding: 5px 12px; border-radius: 999px;
+  background: rgba(13, 24, 41, .88); color: var(--gold-light);
+  border: 1px solid rgba(213, 181, 117, .55); font-size: .78rem; font-weight: 800;
+}
+.web-mpro-body { min-width: 0; }
+.web-mpro-title { margin: 0 0 8px; font-family: var(--font-serif); font-size: clamp(1.08rem, 2vw, 1.3rem); color: var(--ivory); line-height: 1.4; }
+.web-mpro-desc { margin: 0 0 10px; font-size: .88rem; color: rgba(245, 241, 232, .88); line-height: 1.7; }
+.web-mpro-desc strong { color: var(--gold-light); }
+.web-mpro-list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 5px; }
+.web-mpro-list li { position: relative; padding-left: 14px; font-size: .84rem; color: rgba(245, 241, 232, .9); line-height: 1.6; }
+.web-mpro-list li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+.web-mpro-pkg {
+  margin: 0 0 12px; padding: 9px 12px; border-radius: 9px;
+  background: rgba(213, 181, 117, .12); border: 1px dashed rgba(213, 181, 117, .55);
+  font-size: .82rem; color: rgba(245, 241, 232, .92); line-height: 1.6;
+}
+.web-mpro-pkg strong { margin-right: 4px; color: var(--gold-light); }
+.web-mpro-pkg span { color: rgba(245, 241, 232, .72); }
+.web-mpro-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.web-mpro-actions .btn { flex: none; }
+
 @media (max-width: 960px) {
   .web-top { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
   .web-plans { grid-template-columns: 1fr; }
   .web-portfolio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .web-mpro-grid { grid-template-columns: 1fr; gap: 14px; }
 }
 @media (max-width: 600px) {
   .web-strengths { grid-template-columns: 1fr; }
@@ -1044,4 +1085,6 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .web-global-actions .btn { width: 100%; }
   .web-kmong .btn { margin-left: 0; width: 100%; }
   .web-h3-lang { font-size: .68rem; }
+  .web-mpro { padding: 14px; }
+  .web-mpro-actions .btn { width: 100%; }
 }

@@ -842,6 +842,10 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .landing-strip-list strong { display: block; font-size: .84rem; line-height: 1.4; word-break: keep-all; }
 .landing-strip-list em { display: block; margin-top: 4px; font-style: normal; font-size: .74rem; font-weight: 700; color: var(--gold-deep); }
+/* 신간 2권 전용 페이지 추가 (2026-12-23) — 기존 5권 카드 아래 안내 한 줄 */
+.landing-strip-new { margin: 12px 0 0; font-size: .9rem; font-weight: 600; color: var(--ink-soft); line-height: 1.6; }
+.landing-strip-new a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+.landing-strip-new a:hover { color: var(--gold-deep); }
 
 @media (max-width: 900px) {
   .landing-strip-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }

@@ -1092,3 +1092,55 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .web-mpro { padding: 14px; }
   .web-mpro-actions .btn { width: 100%; }
 }
+
+/* ---------- 책 소개 쇼츠 모음 (2026-12-24) ---------- */
+.section-shorts {
+  background:
+    radial-gradient(circle at 12% 0%, rgba(213, 181, 117, .14), transparent 52%),
+    linear-gradient(170deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color: var(--ivory);
+}
+.section-shorts .kicker { color: var(--gold); }
+.section-shorts .section-desc { color: rgba(245, 241, 232, .86); }
+.shorts-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+.short-card {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: linear-gradient(168deg, rgba(29, 50, 83, .92) 0%, rgba(13, 24, 41, .96) 100%);
+  border: 1px solid rgba(213, 181, 117, .35);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.short-card:hover, .short-card:focus-within {
+  transform: translateY(-3px); box-shadow: var(--shadow-lg);
+  border-color: rgba(213, 181, 117, .65);
+}
+.short-media { background: #000; }
+.short-media video {
+  display: block; width: 100%; height: auto; aspect-ratio: 9 / 16;
+  object-fit: cover; background: #000;
+}
+.short-body { display: flex; flex-direction: column; gap: 6px; flex: 1; padding: 14px 14px 16px; }
+.short-status {
+  align-self: flex-start; margin: 0;
+  font-size: .7rem; font-weight: 800; line-height: 1.45; letter-spacing: .01em;
+  padding: 4px 10px; border-radius: 999px;
+}
+.short-status.is-sale { background: rgba(213, 181, 117, .18); color: var(--gold-light); border: 1px solid rgba(213, 181, 117, .55); }
+.short-status.is-mixed { background: transparent; color: var(--gold-light); border: 1px solid rgba(213, 181, 117, .5); }
+.short-status.is-pending { background: rgba(245, 241, 232, .07); color: rgba(245, 241, 232, .82); border: 1px solid rgba(245, 241, 232, .3); }
+.short-card h3 { margin: 2px 0 0; font-family: var(--font-serif); font-size: clamp(.98rem, 1.4vw, 1.08rem); line-height: 1.42; }
+.short-card h3 a { color: var(--ivory); text-decoration: none; }
+.short-card h3 a:hover, .short-card h3 a:focus-visible { color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; }
+.short-desc { margin: 0; font-size: .82rem; line-height: 1.55; color: rgba(245, 241, 232, .8); }
+.shorts-note { margin: 20px 0 0; font-size: .86rem; line-height: 1.8; color: rgba(245, 241, 232, .72); }
+
+@media (max-width: 860px) {
+  .shorts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .short-body { padding: 12px 12px 14px; }
+  .short-status { font-size: .66rem; padding: 3px 8px; }
+  .shorts-note { margin-top: 16px; }
+}

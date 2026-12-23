@@ -449,6 +449,9 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
 .store-card a.store-btn.is-active { background: var(--gold); color: var(--navy-deep); }
 .store-notify { display: block; text-align: center; font-size: .84rem; font-weight: 700; color: var(--gold-deep); margin-bottom: 8px; }
 .store-id { margin: 0; font-size: .74rem; color: var(--muted); text-align: center; letter-spacing: .01em; }
+.store-qr { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; padding: 8px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--ivory); }
+.store-qr img { width: 72px; height: 72px; flex: none; border-radius: 6px; }
+.store-qr span { font-size: .8rem; font-weight: 700; color: var(--ink-soft); line-height: 1.4; }
 
 .store-foot {
   margin-top: 18px;

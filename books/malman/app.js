@@ -12,6 +12,7 @@
   var LABEL = {
     upaper: '유페이퍼에서 구매하기',
     kmong: '크몽에서 구매하기',
+    kyoboEbook: '교보eBook에서 구매하기',
     ppl: '교보문고에서 구매하기',
     bookk: '부크크에서 구매하기'
   };

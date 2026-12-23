@@ -38,12 +38,16 @@
       "isbn": "종이책 979-11-12-40969-0 (부크크 발급) · 전자책 ISBN·UCI 발급 승인 대기",
       "status": "pending",
       "statusLabel": "유페이퍼 승인 대기 · 제휴 4사 신청 완료",
-      "statusNote": "부크크 종이책 22,000원 · 도서번호 735469 심사중(2026-12-18, ISBN 979-11-12-40969-0 판권지 수정본 회신 완료) · 교보문고 퍼플 신청 완료 · 크몽 승인 대기",
+      "statusNote": "부크크 종이책 22,000원 · 도서번호 735469 심사중(2026-12-18, ISBN 979-11-12-40969-0 판권지 수정본 회신 완료) · 교보문고 퍼플 신청 완료 · 크몽 PDF 19,000원 판매 중(A4 172면, 2026-12-23 승인)",
       "landing": "books/studio/",
       "links": [
         {
           "label": "유페이퍼 페이지 보기",
           "url": "https://glassinkorea.upaper.kr/content/1235684"
+        },
+        {
+          "label": "크몽에서 보기",
+          "url": "https://kmong.com/gig/937396"
         }
       ],
       "qr": "images/qr-studio.png",
@@ -71,7 +75,7 @@
       "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
       "status": "pending",
       "statusLabel": "유페이퍼 승인 대기 · 제휴 4사 신청 완료",
-      "statusNote": "부록 「나런 출판 도우미」 웹앱(pub-helper) 연동 · 교보문고 퍼플 14,000원·크몽 15,000원 신청 완료",
+      "statusNote": "부록 「나런 출판 도우미」 웹앱(pub-helper) 연동 · 교보문고 퍼플 14,000원·크몽 15,000원 판매 중(A4 80면, 2026-12-23)",
       "landing": "books/malhanmadi/",
       "links": [
         {
@@ -81,6 +85,10 @@
         {
           "label": "나런 출판 도우미 웹앱",
           "url": "https://nasc1956-debug.github.io/narun-creator/pub-helper/"
+        },
+        {
+          "label": "크몽에서 보기",
+          "url": "https://kmong.com/gig/937320"
         }
       ],
       "qr": "images/qr-mal-hanmadi.png",
@@ -108,7 +116,7 @@
       "isbn": "9791144463523",
       "status": "sale",
       "statusLabel": "유페이퍼 · 교보eBook 판매 중",
-      "statusNote": "2026-12-23 교보문고 eBook 판매 개시(9,900원 · ISBN 9791144463523) · 2026-12-18 재검수 승인 · 유페이퍼 자체 판매 중 · 예스24·알라딘·리디북스 제휴는 요청 대기 중 · UCI 승인 대기 · 부크크 종이책 154쪽 · 13,000원(재제출 순번 대기 · 도서번호 729394) · 교보문고 퍼플 13,000원 검수 대기",
+      "statusNote": "2026-12-23 교보문고 eBook 판매 개시(9,900원 · ISBN 9791144463523) · 2026-12-18 재검수 승인 · 유페이퍼 자체 판매 중 · 예스24·알라딘·리디북스 제휴는 요청 대기 중 · UCI 승인 대기 · 부크크 종이책 154쪽 · 13,000원(재제출 순번 대기 · 도서번호 729394) · 교보문고 퍼플 13,000원 검수 대기 · 크몽 PDF 13,000원 판매 중(A4 120면, 2026-12-23 승인)",
       "landing": "books/malman/",
       "links": [
         {
@@ -118,6 +126,10 @@
         {
           "label": "교보eBook에서 보기",
           "url": "https://ebook-product.kyobobook.co.kr/ebook/E000013993777"
+        },
+        {
+          "label": "크몽에서 보기",
+          "url": "https://kmong.com/gig/954376"
         }
       ],
       "tags": [
@@ -145,7 +157,7 @@
       "isbn": "9791144469266",
       "status": "sale",
       "statusLabel": "유페이퍼 · 교보eBook 판매 중",
-      "statusNote": "2026-12-22 교보문고 eBook 판매 개시(9,900원 · ISBN 9791144469266) · 2026-12-18 유페이퍼 판매 개시 · 예스24·알라딘·리디북스 제휴는 요청 대기 중 · UCI 승인 대기 · 부크크 종이책 122쪽(2026-12-18 개정판) 재제출 대기 · 교보문고 퍼플 9,900원 검수 대기",
+      "statusNote": "2026-12-22 교보문고 eBook 판매 개시(9,900원 · ISBN 9791144469266) · 2026-12-18 유페이퍼 판매 개시 · 예스24·알라딘·리디북스 제휴는 요청 대기 중 · UCI 승인 대기 · 부크크 종이책 122쪽(2026-12-18 개정판) 재제출 대기 · 교보문고 퍼플 9,900원 검수 대기 · 크몽 PDF 11,000원 판매 중(A4 104면, 2026-12-23 승인)",
       "landing": "books/wangchobo/",
       "links": [
         {
@@ -155,6 +167,10 @@
         {
           "label": "교보eBook에서 보기",
           "url": "https://ebook-product.kyobobook.co.kr/ebook/E000013987828"
+        },
+        {
+          "label": "크몽에서 보기",
+          "url": "https://kmong.com/gig/954409"
         }
       ],
       "tags": [
@@ -182,12 +198,16 @@
       "isbn": "발급 승인 대기 (ISBN · UCI 신청 완료)",
       "status": "sale",
       "statusLabel": "유페이퍼 판매 중",
-      "statusNote": "2026-12-20 수정본(헌정사·AI 협업 고지) 재승인 · 유페이퍼 자체 판매 중 · 제휴 4사는 UCI 발급 대기 · 교보문고 퍼플 13,800원 검수 대기 · 부크크 종이책 188쪽 · 13,800원 표지 보완본 완비(재제출 대기)",
+      "statusNote": "2026-12-20 수정본(헌정사·AI 협업 고지) 재승인 · 유페이퍼 자체 판매 중 · 제휴 4사는 UCI 발급 대기 · 교보문고 퍼플 13,800원 검수 대기 · 부크크 종이책 188쪽 · 13,800원 표지 보완본 완비(재제출 대기) · 크몽 PDF 12,000원 판매 중(A4 101면, 2026-12-23 승인)",
       "landing": "books/love/",
       "links": [
         {
           "label": "유페이퍼 페이지 보기",
           "url": "https://glassinkorea.upaper.kr/content/1234705"
+        },
+        {
+          "label": "크몽에서 보기",
+          "url": "https://kmong.com/gig/954429"
         }
       ],
       "qr": "images/qr-love.png",

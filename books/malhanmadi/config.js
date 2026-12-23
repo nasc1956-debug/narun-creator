@@ -10,7 +10,8 @@
    ============================================================ */
 window.BOOK_LINKS = {
   upaper: "https://glassinkorea.upaper.kr/content/1235924",
-  kmong: "",
+  /* 크몽 — PDF 전자책 · A4 80면 · 15,000원 · 판매 중 (2026-12-23 승인 · 서비스 #937320) */
+  kmong: "https://kmong.com/gig/937320",
   ppl: "",
   bookk: ""
 };

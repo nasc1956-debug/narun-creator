@@ -10,7 +10,8 @@
    ============================================================ */
 window.BOOK_LINKS = {
   upaper: "https://glassinkorea.upaper.kr/content/1234951",
-  kmong: "",
+  /* 크몽 — PDF 전자책 · A4 120면 · 13,000원 · 판매 중 (2026-12-23 승인 · 서비스 #954376) */
+  kmong: "https://kmong.com/gig/954376",
   /* 교보문고 eBook(전자책) — 2026-12-23 판매 개시 · 9,900원 · ISBN 9791144463523.
      종이책 퍼플(ppl)과는 다른 카드입니다. ppl은 검수 대기 중이라 계속 비워 둡니다. */
   kyoboEbook: "https://ebook-product.kyobobook.co.kr/ebook/E000013993777",

@@ -14,11 +14,45 @@ js/main.js          도서 목록 표시·메뉴·문의 동작
 data/books.json     ★ 도서 목록 데이터(책 추가·수정은 여기서)
 images/             표지·배너·공유 이미지
 favicon.svg         브라우저 탭 아이콘
-robots.txt          검색 로봇 안내
+robots.txt          검색 로봇·AI 검색 크롤러 안내
 sitemap.xml         검색엔진용 주소 목록
-tools/set_site_url.py  배포 주소를 한 번에 바꾸는 도우미
+llms.txt            AI 검색(ChatGPT·Perplexity·Gemini·Claude)용 사이트 요약
 .nojekyll           GitHub Pages 가 파일을 그대로 올리도록 하는 표시
+tools/set_site_url.py  배포 주소를 한 번에 바꾸는 도우미
 ```
+
+## 공식 채널 · 주요 링크
+
+| 구분 | 주소 |
+| --- | --- |
+| 공식 홈페이지 | <https://nasc1956-debug.github.io/narun-creator/> |
+| 사이트맵 | <https://nasc1956-debug.github.io/narun-creator/sitemap.xml> |
+| AI 검색용 요약(llms.txt) | <https://nasc1956-debug.github.io/narun-creator/llms.txt> |
+| 네이버 블로그 「부산 북구 별빛 길잡이」 | <https://blog.naver.com/start2024-> |
+| 네이버 카페 | <https://cafe.naver.com/narunaicreator> |
+| 유페이퍼 작가 서점 | <https://glassinkorea.upaper.kr/> |
+| 홈페이지·랜딩페이지 제작 안내 | <https://nasc1956-debug.github.io/narun-creator/services/web/> |
+| 나런 출판 도우미 | <https://nasc1956-debug.github.io/narun-creator/pub-helper/> |
+| 크몽 — 홈페이지 제작 (45,000원~) | <https://kmong.com/gig/957385> |
+| 크몽 — 홈페이지+홍보영상 통합 제작 (290,000원~) | <https://kmong.com/gig/974729> |
+| GitHub 저장소 | <https://github.com/nasc1956-debug/narun-creator> |
+| 문의 Google 폼 | <https://docs.google.com/forms/d/e/1FAIpQLSe4lUDU0k5g4uM4-O88-L2Ix6E1d1zN85hxQAQB95-n0sBOjQ/viewform> |
+
+신간 8권 전용 랜딩페이지 (모두 `https://nasc1956-debug.github.io/narun-creator/books/{slug}/`):
+
+| 책 | slug |
+| --- | --- |
+| 내 책 한 권 내는 법 | `naechaek` |
+| 말 한마디로 책이 되다 | `malhanmadi` |
+| AI와 함께 만드는 나만의 1인 창작 스튜디오 | `studio` |
+| 말만 하세요, AI가 다녀올게요 | `malman` |
+| 왕초보를 위한 AI 에이전트 활용법 | `wangchobo` |
+| 사랑은 알고 있는 것만으로 완성되지 않는다 | `love` |
+| 배리어프리 자막 제작의 실제 | `barrierfree` |
+| 오늘도 나는 기록한다, 누군가의 삶이 빛나도록 | `record` |
+
+[이웃101] 다국어 안내 페이지: `iut101/`(한국어) · `iut101/ja/` · `iut101/zh-hant/` · `iut101/en/`
+`llms.txt`는 사이트의 제목·설명·판매 상태가 바뀔 때 함께 업데이트해 주세요.
 
 ## 1) 내 컴퓨터에서 미리 보기
 

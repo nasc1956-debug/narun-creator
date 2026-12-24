@@ -1093,7 +1093,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .web-mpro-actions .btn { width: 100%; }
 }
 
-/* ---------- 책 소개 쇼츠 모음 (2026-12-24) ---------- */
+/* ---------- 책 소개 쇼츠 모음 (2026-12-25 · 9편 · 3×3) ---------- */
 .section-shorts {
   background:
     radial-gradient(circle at 12% 0%, rgba(213, 181, 117, .14), transparent 52%),
@@ -1103,7 +1103,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .section-shorts .kicker { color: var(--gold); }
 .section-shorts .section-desc { color: rgba(245, 241, 232, .86); }
 .shorts-grid {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(14px, 2vw, 22px);
 }
 .short-card {

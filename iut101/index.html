@@ -142,6 +142,29 @@
           "item": "https://nasc1956-debug.github.io/narun-creator/iut101/"
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://nasc1956-debug.github.io/narun-creator/iut101/#promo-video",
+      "name": "25초 소개 영상 (English) — [이웃101]",
+      "description": "부산 광안리해변까지 도보 약 1분 거리, 1층 101호 외국인 전용 정식 허가 스테이 [이웃101]을 25초로 소개하는 영어 나레이션 영상입니다. 객실·주변·정식 허가 제2025-148호·평점 5.0·후기 27개·상위 5% 정보를 담았습니다.",
+      "thumbnailUrl": [
+        "https://nasc1956-debug.github.io/narun-creator/iut101/media/poster-en.jpg"
+      ],
+      "contentUrl": "https://nasc1956-debug.github.io/narun-creator/iut101/media/promo-en.mp4",
+      "duration": "PT25S",
+      "uploadDate": "2026-12-25T11:28:00+09:00",
+      "inLanguage": "en",
+      "width": 1080,
+      "height": 1920,
+      "isPartOf": {
+        "@id": "https://nasc1956-debug.github.io/narun-creator/iut101/#webpage"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "NA RUN AI 크리에이터 연구소",
+        "url": "https://nasc1956-debug.github.io/narun-creator/"
+      }
     }
   ]
 }
@@ -329,6 +352,17 @@
   .footer-brand{font-size:17px;font-weight:800;color:#fff;letter-spacing:.02em;margin-bottom:6px;}
   .footer-line{max-width:840px;margin:0 auto;}
   .footer-disclaimer{margin-top:7px;color:#8fa9b4;max-width:760px;margin-left:auto;margin-right:auto;}
+
+  /* ---------- Promo video ---------- */
+  .video-section{padding:clamp(50px,6vw,78px) 0 clamp(34px,4vw,54px);}
+  .video-inner{display:flex;flex-direction:column;align-items:center;text-align:center;}
+  .video-inner .section-head{margin:0 auto clamp(20px,2.6vw,30px);}
+  .video-inner .section-head .kicker{justify-content:center;}
+  .video-card{width:100%;max-width:360px;background:#fff;border:1px solid rgba(12,43,69,.08);border-radius:28px;padding:11px;box-shadow:var(--shadow);}
+  .video-box{position:relative;width:100%;aspect-ratio:9/16;border-radius:19px;overflow:hidden;background:#0c2b45;}
+  .video-box video{display:block;width:100%;height:100%;object-fit:cover;background:#0c2b45;}
+  .video-note{display:flex;align-items:flex-start;justify-content:center;gap:7px;margin-top:14px;font-size:12.8px;color:var(--muted);line-height:1.6;text-align:center;max-width:440px;}
+  .video-note .ic{width:15px;height:15px;color:var(--emerald);flex:none;margin-top:2.5px;}
 
   /* ---------- Responsive ---------- */
   @media (max-width:980px){
@@ -588,6 +622,24 @@
       <div class="trust-item"><strong data-i18n="t4_num">101</strong><span data-i18n="t4_label">1층 101호 · 계단 없음</span></div>
     </div>
   </div>
+
+  <!-- ================= PROMO VIDEO ================= -->
+  <section class="section video-section" id="video" aria-labelledby="videoTitle">
+    <div class="wrap video-inner">
+      <div class="section-head">
+        <p class="kicker">홍보 영상</p>
+        <h2 id="videoTitle">25초 소개 영상</h2>
+      </div>
+      <div class="video-card">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" width="1080" height="1920" poster="https://nasc1956-debug.github.io/narun-creator/iut101/media/poster-en.jpg" aria-label="[이웃101] 25초 소개 영상 (English)">
+            <source src="https://nasc1956-debug.github.io/narun-creator/iut101/media/promo-en.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <p class="video-note"><svg class="ic" aria-hidden="true"><use href="#i-info"></use></svg><span>English · 해외 게스트용 25초 영상입니다. 재생 버튼을 누르고 소리를 켜면 들으실 수 있어요.</span></p>
+    </div>
+  </section>
 
   <!-- ================= HIGHLIGHTS ================= -->
   <section class="section" id="highlights" aria-labelledby="hiTitle">

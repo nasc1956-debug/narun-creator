@@ -29,6 +29,19 @@
 <meta name="twitter:image" content="https://nasc1956-debug.github.io/narun-creator/books/love/img/og-love.jpg">
 
 <link rel="stylesheet" href="style.css?v=20261224a">
+<style>
+/* ---------- YouTube Shorts 버튼 (2026-12-25) ---------- */
+.btn-yt {
+  display: flex; width: 100%; max-width: 360px;
+  margin: clamp(18px, 2.6vw, 24px) auto 0;
+  background: var(--ivory); color: var(--navy);
+  border: 1.5px solid var(--gold);
+  box-shadow: 0 14px 28px -18px rgba(var(--gold-rgb), .85);
+}
+.btn-yt:hover { background: var(--gold-light); color: var(--navy-deep); border-color: var(--gold-light); }
+.btn-yt svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.btn-yt .yt-play { color: var(--gold-deep); }
+</style>
 <script src="config.js?v=20261224a" defer></script>
 <script src="app.js?v=20261224a" defer></script>
 
@@ -322,6 +335,11 @@
         </div>
         <figcaption class="shorts-caption">『사랑은 알고 있는 것만으로 완성되지 않는다』 책 소개 쇼츠 · 약 40초 · 별빛길잡이 나승천</figcaption>
       </figure>
+      <a class="btn btn-yt" href="https://www.youtube.com/shorts/Od04Ec5_VYo" target="_blank" rel="noopener noreferrer" aria-label="『사랑은 알고 있는 것만으로 완성되지 않는다』 쇼츠를 YouTube Shorts로 보기 (새 창에서 열립니다)">
+        <svg class="yt-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2l5.2 2.8L10 14.8z" fill="currentColor" stroke="none"/></svg>
+        <span>YouTube Shorts로 보기</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5.5a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-13a.5.5 0 0 1 .5-.5H10"/></svg>
+      </a>
       <div class="shorts-actions">
         <a class="btn btn-gold" href="#stores">서점별 현황 보기</a>
         <a class="btn btn-outline-light" href="../../#shorts">다른 책 쇼츠도 보기</a>

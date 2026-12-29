@@ -12,6 +12,9 @@ css/style.css       디자인(색·여백·반응형)
 js/config.js        ★ 설정 파일 — 카페·블로그 주소, 문의 접수 방식
 js/main.js          도서 목록 표시·메뉴·문의 동작
 data/books.json     ★ 도서 목록 데이터(책 추가·수정은 여기서)
+data/newsletters.json  ★ AI 뉴스레터 원고 데이터(새 호 추가는 여기서)
+newsletter/         AI 뉴스레터 아카이브 페이지(index.html는 tools/build_newsletter.py가 생성)
+tools/build_newsletter.py  newsletters.json → newsletter/index.html 생성기
 images/             표지·배너·공유 이미지
 favicon.svg         브라우저 탭 아이콘
 robots.txt          검색 로봇·AI 검색 크롤러 안내
@@ -111,7 +114,19 @@ python3 -m http.server 8000
 
 영상을 더 올리면 `video-card` 를 한 벌 더 복사해 제목·해설·주소·QR만 바꾸면 됩니다.
 
-## 7) 지켜야 할 것
+## 7) AI 뉴스레터 아카이브 (newsletter/)
+
+매일 아침 8시에 발행하는 「NA RUN AI 뉴스레터」를 호수별로 모아 두는 페이지입니다.
+주소: <https://nasc1956-debug.github.io/narun-creator/newsletter/>
+(호수 앵커 `#issue-004` ~ `#issue-001` — 최신 호가 맨 위)
+
+- **원고 데이터**: `data/newsletters.json` 의 `issues` 배열 (최신 호가 맨 앞)
+- **페이지 생성**: `python3 tools/build_newsletter.py` → `newsletter/index.html` 을 다시 씀
+- **호수 추가 순서**: ① `issues` 맨 앞에 새 호 항목을 복사해 `no`·`id`·`label`·`date`·`dateLabel`·`title`·`subtitle`·`summary`·`groups`·`editorNote`·`tags`를 고칩니다. ② `build_newsletter.py`를 실행합니다. ③ `index.html` 의 `#newsletter`(최신호 카드·1~4호 목록)와 `sitemap.xml` 의 `lastmod`, `llms.txt` 의 뉴스레터 목록을 새 호에 맞게 고칩니다.
+- `newsletter/newsletter.css` 는 이 페이지 전용 스타일이고, 공통 색·글꼴·헤더·푸터·버튼은 `css/style.css` 를 그대로 씁니다.
+- `index.html` 의 `#newsletter` 섹션과 상단 메뉴 「AI 뉴스레터」가 이 페이지로 연결합니다.
+
+## 8) 지켜야 할 것
 
 - 비밀번호·API 키·주민번호 같은 개인정보를 이 폴더에 넣지 마세요. (모두 공개됩니다)
 - 확인되지 않은 ISBN·출간일·가격·구매 링크를 적지 마세요.

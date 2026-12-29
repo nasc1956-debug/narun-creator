@@ -1,0 +1,461 @@
+/* ============================================================
+   NA RUN AI 뉴스레터 아카이브 (/newsletter/) — 전용 스타일
+   기본 색·글꼴·헤더·푸터·버튼은 ../css/style.css 를 그대로 씁니다.
+   팔레트: 딥 네이비 #142440 · 골드 #D5B575 · 아이보리 #F5F1E8
+   ============================================================ */
+
+/* ---------- 상단 메뉴: 현재 페이지 표시 ---------- */
+.primary-nav a[aria-current="page"] { background: var(--gold); color: var(--navy-deep); font-weight: 700; }
+
+/* ---------- 아카이브 머리말 ---------- */
+.nl-hero {
+  position: relative;
+  color: var(--ivory);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(213, 181, 117, .22), transparent 46%),
+    radial-gradient(circle at 92% 100%, rgba(213, 181, 117, .12), transparent 52%),
+    linear-gradient(165deg, #172a46 0%, var(--navy) 44%, var(--navy-deep) 100%);
+  border-bottom: 1px solid rgba(213, 181, 117, .28);
+  padding: clamp(44px, 6.5vw, 80px) 0 clamp(36px, 5vw, 60px);
+}
+.nl-hero .eyebrow { margin-bottom: 14px; }
+.nl-hero h1 {
+  font-family: var(--font-serif);
+  color: var(--ivory);
+  letter-spacing: .01em;
+  margin-bottom: 14px;
+}
+.nl-hero h1::after {
+  content: "";
+  display: block;
+  width: 68px;
+  height: 3px;
+  margin-top: 20px;
+  background: linear-gradient(90deg, var(--gold), rgba(213, 181, 117, 0));
+}
+.nl-hero-lead {
+  max-width: 780px;
+  margin: 0 0 20px;
+  font-size: clamp(1.02rem, 1.6vw, 1.14rem);
+  line-height: 1.8;
+  color: rgba(245, 241, 232, .92);
+}
+.nl-hero-lead strong { color: var(--gold-light); }
+.nl-hero-facts {
+  list-style: none;
+  margin: 0 0 26px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+.nl-hero-facts li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  padding: 7px 15px;
+  border-radius: 999px;
+  background: rgba(245, 241, 232, .08);
+  border: 1px solid rgba(213, 181, 117, .4);
+  font-size: .9rem;
+  line-height: 1.5;
+  color: var(--ivory);
+}
+.nl-hero-facts span { color: var(--gold); font-weight: 800; font-size: .8rem; letter-spacing: .08em; }
+.nl-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.nl-hero-actions .btn { min-height: 50px; font-size: .98rem; }
+
+/* ---------- 호수 바로가기 ---------- */
+.nl-toc {
+  background: var(--ivory);
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0 22px;
+}
+.nl-toc-title {
+  margin: 0 0 12px;
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: var(--gold-deep);
+}
+.nl-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.nl-toc-list li { margin: 0; min-width: 0; }
+.nl-toc-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  height: 100%;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  color: var(--navy);
+  text-decoration: none;
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+.nl-toc-list a:hover, .nl-toc-list a:focus-visible {
+  border-color: var(--gold-deep);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+  color: var(--navy);
+}
+.nl-toc-no { font-weight: 800; font-size: .98rem; color: var(--navy); }
+.nl-toc-date { font-size: .8rem; color: var(--muted); }
+.nl-toc-t { font-size: .88rem; font-weight: 600; line-height: 1.55; color: var(--ink); }
+
+/* ---------- 지면(호수별 카드) ---------- */
+.nl-issues {
+  padding-top: clamp(36px, 5vw, 64px);
+  padding-bottom: clamp(28px, 4vw, 48px);
+  display: grid;
+  gap: clamp(28px, 4vw, 52px);
+}
+.nl-issue {
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  /* style.css 의 html{scroll-padding-top:84px}에 더해지므로 작게만 둔다 */
+  scroll-margin-top: 4px;
+}
+
+.nl-issue-head {
+  position: relative;
+  padding: clamp(20px, 3vw, 36px) clamp(18px, 3vw, 40px) clamp(18px, 2.4vw, 28px);
+  color: var(--ivory);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(213, 181, 117, .2), transparent 46%),
+    linear-gradient(165deg, #172a46 0%, var(--navy) 46%, var(--navy-deep) 100%);
+  border-bottom: 3px solid var(--gold);
+}
+.nl-issue-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 16px;
+  margin-bottom: 6px;
+}
+.nl-issue-badge {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: .04em;
+  color: var(--gold);
+}
+.nl-issue-badge-no { font-size: .62em; letter-spacing: .14em; margin-right: 2px; }
+.nl-issue-date {
+  margin: 0;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: var(--gold-light);
+}
+.nl-issue-title {
+  margin: 6px 0 6px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.34rem, 2.6vw, 1.9rem);
+  line-height: 1.42;
+  letter-spacing: -.005em;
+  color: var(--ivory);
+}
+.nl-issue-sub {
+  margin: 0 0 16px;
+  font-size: .88rem;
+  color: rgba(245, 241, 232, .74);
+}
+.nl-summary {
+  margin: 0;
+  padding: 14px 18px;
+  background: rgba(245, 241, 232, .08);
+  border: 1px solid rgba(213, 181, 117, .45);
+  border-left: 5px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+}
+.nl-summary-label {
+  margin: 0 0 4px;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  color: var(--gold);
+}
+.nl-summary-text {
+  margin: 0;
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1.72;
+  color: var(--ivory);
+}
+
+.nl-issue-body { padding: clamp(18px, 3vw, 34px) clamp(16px, 3vw, 40px) clamp(20px, 3vw, 30px); }
+
+.nl-intro { margin: 0 0 18px; }
+.nl-intro p { margin: 0 0 8px; font-size: 1rem; line-height: 1.85; color: var(--ink-soft); }
+.nl-intro p:last-child { margin-bottom: 0; }
+
+.nl-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2.2vw, 24px);
+  align-items: stretch;
+}
+.nl-group {
+  min-width: 0;
+  padding: clamp(14px, 2vw, 22px);
+  background: #fbf8f2;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.nl-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--gold);
+  font-size: clamp(1.02rem, 1.5vw, 1.18rem);
+  color: var(--navy);
+}
+.nl-group-title::before {
+  content: "";
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px rgba(213, 181, 117, .25);
+}
+.nl-group.is-domestic .nl-group-title::before { background: var(--navy-soft); box-shadow: 0 0 0 3px rgba(29, 50, 83, .18); }
+
+.nl-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.nl-item { margin: 0; min-width: 0; }
+.nl-item + .nl-item { border-top: 1px dashed var(--line-strong); padding-top: 18px; }
+.nl-item-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-size: clamp(1rem, 1.45vw, 1.12rem);
+  line-height: 1.52;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -.005em;
+}
+.nl-item-num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold-light);
+  font-family: var(--font-serif);
+  font-size: .86rem;
+  font-weight: 700;
+}
+.nl-item-body {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  line-height: 1.85;
+  color: var(--ink);
+}
+.nl-meaning {
+  margin: 0 0 12px;
+  padding: 10px 14px 11px;
+  background: rgba(213, 181, 117, .16);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+}
+.nl-meaning-label {
+  margin: 0 0 2px;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  color: #866628;
+}
+.nl-meaning-text {
+  margin: 0;
+  font-size: .98rem;
+  font-weight: 600;
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+.nl-sources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+.nl-sources-label {
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  color: var(--muted);
+}
+.nl-source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  min-height: 42px;
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--white);
+  color: var(--navy);
+  font-size: .88rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color .16s ease, background-color .16s ease;
+}
+.nl-source-link:hover, .nl-source-link:focus-visible {
+  border-color: var(--gold-deep);
+  background: var(--ivory);
+  color: var(--navy-deep);
+}
+.nl-source-link .cta-arrow { color: var(--gold-deep); }
+
+/* ---------- 70대 시니어 AI 작가의 한마디 ---------- */
+.nl-editor {
+  margin-top: clamp(16px, 2.2vw, 24px);
+  padding: clamp(16px, 2.2vw, 26px);
+  border-radius: 12px;
+  background: linear-gradient(165deg, var(--navy) 0%, var(--navy-deep) 100%);
+  border: 1px solid rgba(213, 181, 117, .4);
+  color: var(--ivory);
+}
+.nl-editor-title {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.04rem, 1.6vw, 1.18rem);
+  color: var(--gold);
+}
+.nl-editor p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.88;
+  color: rgba(245, 241, 232, .94);
+}
+
+/* ---------- 해시태그 ---------- */
+.nl-tags {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.nl-tags li {
+  margin: 0;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  font-size: .8rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ---------- 카드 아래 링크 ---------- */
+.nl-issue-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.nl-foot-link {
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.nl-foot-link:hover, .nl-foot-link:focus-visible { color: var(--navy); text-decoration: underline; }
+.nl-foot-perma { font-weight: 600; color: var(--muted); }
+
+/* ---------- 구독 안내 ---------- */
+.nl-subscribe { padding: 8px 0 clamp(48px, 7vw, 88px); }
+.nl-subscribe-box {
+  padding: clamp(24px, 4vw, 48px);
+  border-radius: var(--radius);
+  color: var(--ivory);
+  background:
+    radial-gradient(circle at 88% 10%, rgba(213, 181, 117, .22), transparent 46%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+  border: 1px solid rgba(213, 181, 117, .45);
+  box-shadow: var(--shadow-lg);
+}
+.nl-subscribe-box .kicker { color: var(--gold); margin-bottom: 8px; }
+.nl-subscribe-box h2 {
+  position: relative;
+  padding-bottom: 14px;
+  font-family: var(--font-serif);
+  color: var(--ivory);
+  margin-bottom: 12px;
+}
+.nl-subscribe-box h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+}
+.nl-subscribe-lead {
+  max-width: 720px;
+  margin: 0 0 22px;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: rgba(245, 241, 232, .88);
+}
+
+/* ---------- 반응형 ---------- */
+@media (max-width: 960px) {
+  .nl-toc-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nl-groups { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .nl-hero { padding: 34px 0 36px; }
+  .nl-hero-actions .btn { width: 100%; }
+  .nl-toc-list { grid-template-columns: 1fr; }
+  .nl-toc-list a { padding: 11px 13px; }
+  .nl-issue-head { padding: 18px 15px 18px; }
+  .nl-issue-body { padding: 16px 15px 20px; }
+  .nl-summary { padding: 11px 13px; }
+  .nl-item-title { font-size: 1rem; }
+  .nl-item-body { font-size: .97rem; }
+  .nl-meaning { padding: 9px 12px 10px; }
+  .nl-source-link { width: 100%; justify-content: space-between; }
+  .nl-issue-foot { flex-direction: column; align-items: flex-start; }
+  .nl-subscribe-box { padding: 22px 16px 24px; }
+}
+
+/* ---------- 인쇄 ---------- */
+@media print {
+  .site-header, .nl-toc, .nl-subscribe, .nl-issue-foot, .nl-hero-actions, .site-footer { display: none !important; }
+  .nl-issue { box-shadow: none; border-color: #999; break-inside: avoid-page; }
+  .nl-issue-head, .nl-editor { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

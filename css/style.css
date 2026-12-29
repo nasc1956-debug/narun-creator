@@ -133,10 +133,11 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .brand-text strong { font-family: var(--font-serif); font-size: 1.18rem; letter-spacing: .12em; color: var(--gold); }
 .brand-text span { font-size: .8rem; letter-spacing: .04em; color: var(--ivory); opacity: .88; }
 
-.primary-nav ul { display: flex; align-items: center; gap: 2px; margin: 0; padding: 0; list-style: none; }
+/* 2026-12-29: 메뉴가 11개('AI 뉴스레터' 추가)가 되어 데스크톱에서도 브랜드가 한 줄에 들어가도록 좌우 여백·글자를 살짝 줄였습니다 */
+.primary-nav ul { display: flex; align-items: center; gap: 0; margin: 0; padding: 0; list-style: none; }
 .primary-nav a {
-  display: block; padding: 10px 9px; border-radius: 8px; white-space: nowrap;
-  color: var(--ivory); text-decoration: none; font-size: .9rem; font-weight: 500;
+  display: block; padding: 10px 6px; border-radius: 8px; white-space: nowrap;
+  color: var(--ivory); text-decoration: none; font-size: .84rem; font-weight: 500;
 }
 .primary-nav a:hover, .primary-nav a:focus-visible { color: var(--navy-deep); background: var(--gold); }
 
@@ -800,7 +801,8 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .footer-inner { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1023px) {
+  /* 2026-12-29: 메뉴 11개가 한 줄에 다 들어가지 않는 폭(1023px 이하)부터 접이식 메뉴를 씁니다 */
   .nav-toggle { display: flex; }
   .primary-nav {
     position: absolute; top: 100%; left: 0; right: 0;
@@ -815,9 +817,9 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .hero-inner { padding-top: 36px; }
 }
 
-@media (max-width: 1080px) and (min-width: 961px) {
-  /* 메뉴가 10개(2026-12-28 '에세이 시리즈'·'그림동화' 추가)가 되어 좌우 여백을 줄입니다 */
-  .primary-nav a { padding: 10px 6px; font-size: .84rem; }
+@media (max-width: 1080px) and (min-width: 1024px) {
+  /* 메뉴 11개(2026-12-29 'AI 뉴스레터' 추가) — 1024~1080px에서는 좌우 여백을 더 줄입니다 */
+  .primary-nav a { padding: 9px 4px; font-size: .8rem; }
   .brand-text span { font-size: .76rem; }
 }
 
@@ -1528,4 +1530,134 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .pic-new-cover { flex: none; }
   .pic-new-cover img { aspect-ratio: 2 / 3; height: auto; }
   .pic-new .pic-actions .pic-link { flex: 1; }
+}
+
+/* ---------- AI 뉴스레터 아카이브 안내 (2026-12-29 · #newsletter) ---------- */
+.news-banner {
+  background:
+    radial-gradient(circle at 8% 0%, rgba(213, 181, 117, .16), transparent 42%),
+    linear-gradient(180deg, #fbf8f2 0%, var(--ivory) 100%);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.news-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr);
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: stretch;
+}
+.news-latest {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2.8vw, 34px);
+  border-radius: var(--radius);
+  color: var(--ivory);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(213, 181, 117, .22), transparent 48%),
+    linear-gradient(165deg, #172a46 0%, var(--navy) 44%, var(--navy-deep) 100%);
+  border: 1px solid rgba(213, 181, 117, .5);
+  box-shadow: var(--shadow-lg);
+}
+.news-badge {
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0 0 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--navy-deep);
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  line-height: 1.5;
+}
+.news-date { margin: 0 0 8px; font-size: .86rem; font-weight: 700; color: var(--gold-light); }
+.news-latest-title {
+  margin: 0 0 14px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.45;
+  color: var(--ivory);
+}
+.news-summary {
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  background: rgba(245, 241, 232, .08);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  font-size: .95rem;
+  line-height: 1.75;
+  color: rgba(245, 241, 232, .92);
+}
+.news-summary strong { display: block; margin-bottom: 2px; font-size: .76rem; letter-spacing: .1em; color: var(--gold); }
+.news-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.news-actions .btn { padding: 12px 20px; font-size: .94rem; min-height: 46px; }
+
+.news-archive { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: stretch; }
+.news-archive li { margin: 0; display: flex; }
+.news-archive-link {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  color: var(--navy);
+  text-decoration: none;
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+.news-archive-link:hover, .news-archive-link:focus-visible {
+  border-color: var(--gold-deep);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+  color: var(--navy);
+}
+.news-archive-no {
+  flex: none;
+  min-width: 66px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: var(--navy);
+  color: var(--gold-light);
+  font-size: .84rem;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: .02em;
+}
+.news-archive-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.news-archive-title { font-size: .95rem; font-weight: 700; line-height: 1.5; color: var(--navy); }
+.news-archive-date { font-size: .78rem; color: var(--muted); }
+.news-archive-tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(213, 181, 117, .25);
+  border: 1px solid rgba(176, 142, 78, .5);
+  font-size: .68rem;
+  font-weight: 800;
+  color: #7a5c22;
+  vertical-align: 2px;
+}
+.news-archive-arrow { flex: none; font-size: 1.05rem; color: var(--gold-deep); font-weight: 700; }
+.news-archive-link:hover .news-archive-arrow { transform: translateX(2px); }
+
+.news-note {
+  margin: 18px 0 0;
+  font-size: .88rem;
+  line-height: 1.8;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 900px) {
+  .news-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .news-latest { padding: 18px 16px; }
+  .news-actions .btn { flex: 1 1 100%; }
+  .news-archive-link { padding: 11px 12px; gap: 10px; }
+  .news-archive-no { min-width: 58px; font-size: .78rem; }
+  .news-archive-title { font-size: .9rem; }
 }

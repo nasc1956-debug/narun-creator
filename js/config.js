@@ -75,5 +75,5 @@ window.NARUN_CONFIG = {
   },
 
   /* 도서관 안내 문구에 쓰는 최종 확인일 ------------------------------ */
-  booksCheckedAt: "2026-12-14"
+  booksCheckedAt: "2026-12-29"
 };

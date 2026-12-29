@@ -241,8 +241,8 @@ def render(data):
     title_seo = "AI 뉴스레터 아카이브 — 매일 아침 국내·해외 AI 소식 | NA RUN AI 크리에이터 연구소"
     desc_seo = (
         "70대 시니어 AI 작가 별빛길잡이 나승천의 NA RUN AI 뉴스레터 아카이브. "
-        "제001호(2026년 12월 26일 창간호)부터 제{last:03d}호(2026년 12월 29일)까지 매일 아침 국내·해외 AI 핵심 소식 4가지와 "
-        "시니어 한 줄 시사점을 한곳에서 읽어 보세요.".format(last=latest["no"])
+        "제001호(2026년 12월 26일 창간호)부터 제{last:03d}호({lastdate})까지 매일 아침 국내·해외 AI 핵심 소식 4가지와 "
+        "시니어 한 줄 시사점을 한곳에서 읽어 보세요.".format(last=latest["no"], lastdate=long_date(latest["date"]))
     )
     og_title = "NA RUN AI 뉴스레터 아카이브 — 매일 아침 국내·해외 AI 소식 (제{0:03d}호~제{1:03d}호)".format(oldest["no"], latest["no"])
 

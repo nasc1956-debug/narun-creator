@@ -1,0 +1,125 @@
+/* ============================================================
+   NA RUN AI 크리에이터 연구소 — 배리어프리·AI 행사 안내 영상 제작 전용 페이지 (2026-12-30)
+   메인 css/style.css 위에 덧입혀 쓰는 페이지 전용 스타일
+   ============================================================ */
+
+.vs-page-hero {
+  background:
+    radial-gradient(circle at 88% 0%, rgba(213, 181, 117, .2), transparent 52%),
+    linear-gradient(170deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color: var(--ivory);
+  padding: clamp(54px, 8vw, 92px) 0 clamp(46px, 7vw, 80px);
+  border-bottom: 1px solid rgba(213, 181, 117, .3);
+}
+.vs-page-hero .kicker { color: var(--gold); }
+.vs-page-hero h1 { color: var(--ivory); font-size: clamp(1.9rem, 4.6vw, 3rem); margin-bottom: .4em; }
+.vs-page-hero h1 em { font-style: normal; color: var(--gold-light); }
+.vs-page-lead { max-width: 780px; margin: 0 0 22px; font-size: 1.04rem; color: rgba(245, 241, 232, .88); line-height: 1.82; }
+.vs-page-lead strong { color: var(--gold-light); }
+.vs-hero-facts { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 24px; padding: 0; }
+.vs-hero-facts li {
+  padding: 7px 14px; border-radius: 999px; font-size: .85rem; font-weight: 700;
+  color: var(--ivory); background: rgba(245, 241, 232, .08); border: 1px solid rgba(213, 181, 117, .45);
+}
+.vs-hero-facts li span { color: var(--gold); margin-right: 6px; }
+.vs-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.vs-hero-actions .btn { flex: none; }
+
+.vs-page-sec { padding: clamp(52px, 7vw, 86px) 0; }
+.vs-page-sec.is-white { background: var(--white); }
+.vs-page-sec.is-ivory { background: var(--ivory); }
+.vs-page-sec.is-navy {
+  background:
+    radial-gradient(circle at 8% 0%, rgba(213, 181, 117, .16), transparent 46%),
+    linear-gradient(170deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color: var(--ivory);
+}
+.vs-page-sec.is-navy .kicker { color: var(--gold); }
+.vs-page-sec.is-navy h2 { color: var(--ivory); }
+.vs-page-sec.is-navy .section-desc { color: rgba(245, 241, 232, .84); }
+.vs-page-sec.is-navy .section-desc strong { color: var(--gold-light); }
+.vs-page-sec.is-ivory .vs-h3,
+.vs-page-sec.is-white .vs-h3 { color: var(--navy); }
+.vs-page-sec.is-ivory .vs-h3-sub,
+.vs-page-sec.is-white .vs-h3-sub { color: var(--muted); }
+
+/* 대상 카드 */
+.vf-aud-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.vf-aud-card {
+  padding: 20px 20px 18px; border-radius: var(--radius);
+  background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--gold);
+  box-shadow: var(--shadow-sm);
+}
+.vf-aud-icon { display: inline-grid; place-items: center; width: 42px; height: 42px; margin-bottom: 8px; border-radius: 12px; background: rgba(213, 181, 117, .18); font-size: 1.2rem; }
+.vf-aud-card h3 { margin: 0 0 4px; font-size: 1.02rem; color: var(--navy); }
+.vf-aud-card p { margin: 0; font-size: .86rem; color: var(--ink-soft); line-height: 1.68; }
+
+.vf-ready {
+  margin: clamp(18px, 2.4vw, 26px) 0 0; padding: 18px 20px; border-radius: var(--radius);
+  background: rgba(20, 36, 64, .045); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+  font-size: .9rem; color: var(--ink-soft); line-height: 1.8;
+}
+.vf-ready strong { color: var(--navy); }
+.vf-ready ul { margin: 6px 0 0; padding-left: 1.1em; }
+.vf-ready li { margin: 0 0 2px; }
+
+/* 만드는 사람 */
+.vf-maker { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }
+.vf-maker-body p { font-size: .95rem; color: var(--ink-soft); line-height: 1.82; }
+.vf-maker-body strong { color: var(--navy); }
+.vf-maker-card {
+  padding: 20px 20px 18px; border-radius: var(--radius);
+  background: var(--ivory); border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+}
+.vf-maker-card h3 { margin: 0 0 10px; font-family: var(--font-serif); font-size: 1.02rem; color: var(--navy); }
+.vf-maker-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.vf-maker-list li { position: relative; padding-left: 16px; font-size: .86rem; color: var(--ink-soft); line-height: 1.65; }
+.vf-maker-list li::before { content: ""; position: absolute; left: 0; top: .66em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.vf-maker-links { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* 자주 묻는 질문 */
+.vf-faq { display: grid; gap: 10px; max-width: 880px; }
+.vf-faq details {
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
+  background: var(--white); box-shadow: var(--shadow-sm);
+}
+.vf-faq summary {
+  cursor: pointer; list-style: none; padding: 15px 20px 15px 46px; position: relative;
+  font-weight: 700; color: var(--navy); font-size: .96rem; line-height: 1.55;
+}
+.vf-faq summary::-webkit-details-marker { display: none; }
+.vf-faq summary::before {
+  content: "Q"; position: absolute; left: 16px; top: 13px;
+  display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(213, 181, 117, .22); color: var(--gold-deep); font-size: .74rem; font-weight: 800;
+}
+.vf-faq details[open] summary { border-bottom: 1px dashed var(--line); }
+.vf-faq details p { margin: 0; padding: 13px 20px 16px 46px; font-size: .9rem; color: var(--ink-soft); line-height: 1.78; }
+.vf-faq details p a { color: var(--navy); font-weight: 700; }
+
+/* 마지막 CTA */
+.vf-apply-band {
+  padding: clamp(24px, 3.4vw, 40px); border-radius: var(--radius);
+  background: rgba(245, 241, 232, .08); border: 1px solid rgba(213, 181, 117, .45); border-left: 4px solid var(--gold);
+}
+.vf-apply-band h2 { margin: 0 0 10px; color: var(--ivory); }
+.vf-apply-band p { margin: 0 0 18px; font-size: .95rem; color: rgba(245, 241, 232, .86); line-height: 1.8; }
+.vf-apply-band p strong { color: var(--gold-light); }
+.vf-apply-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.vf-apply-actions .btn { flex: none; }
+.vf-apply-note { margin: 14px 0 0; font-size: .84rem; color: rgba(245, 241, 232, .66); }
+.vf-apply-note a { color: var(--gold-light); }
+
+@media (max-width: 900px) {
+  .vf-aud-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vf-maker { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .vf-aud-grid { grid-template-columns: 1fr; }
+  .vs-hero-actions { width: 100%; }
+  .vs-hero-actions .btn { width: 100%; }
+  .vf-apply-actions { width: 100%; }
+  .vf-apply-actions .btn { width: 100%; }
+  .vf-faq summary { padding: 14px 16px 14px 44px; }
+  .vf-faq details p { padding: 12px 16px 14px 44px; }
+}

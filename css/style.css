@@ -1772,6 +1772,8 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 }
 .vs-flow li strong { display: block; margin-bottom: 2px; color: var(--gold-light); font-size: .98rem; }
 .vs-flow li.is-first { border-color: var(--gold); background: rgba(213, 181, 117, .14); }
+.vs-flow li a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.vs-flow li a:hover { color: var(--white); }
 .vs-checklist { margin: 12px 0 0; padding: 14px 18px; border-radius: var(--radius-sm); background: rgba(245, 241, 232, .06); border: 1px dashed rgba(213, 181, 117, .4); font-size: .88rem; color: rgba(245, 241, 232, .85); line-height: 1.8; }
 .vs-checklist strong { color: var(--gold-light); }
 

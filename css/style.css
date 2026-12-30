@@ -650,6 +650,32 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
 .videos-note {
   margin: 22px 0 0; font-size: .88rem; line-height: 1.8; color: var(--muted);
 }
+/* 공식 유튜브 채널 연결 (2026-12-30) */
+.video-channel-cta {
+  margin: 30px 0 0;
+  padding: clamp(22px, 3vw, 30px) clamp(22px, 3vw, 32px);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 28px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+  border: 1px solid rgba(213, 181, 117, .45);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  color: var(--ivory);
+}
+.video-channel-text { flex: 1 1 420px; min-width: 0; }
+.video-channel-cta h3 {
+  margin: 0 0 6px; color: var(--ivory);
+  font-family: var(--font-serif); font-size: clamp(1.12rem, 1.9vw, 1.3rem);
+}
+.video-channel-cta p {
+  margin: 0; font-size: .93rem; line-height: 1.7; color: rgba(245, 241, 232, .9);
+}
+.video-channel-cta .video-channel-kicker {
+  margin: 0 0 6px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: var(--gold);
+}
+.video-channel-cta .btn { flex: 0 0 auto; }
+@media (max-width: 720px) {
+  .video-channel-cta .btn { flex: 1 1 100%; }
+}
 /* 신간 홍보영상 피처 카드 (2026-12-27) */
 .video-feature { margin-bottom: clamp(20px, 2.6vw, 30px); }
 .video-feature-grid {

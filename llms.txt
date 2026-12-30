@@ -34,6 +34,7 @@
 - 2026년 12월: NA RUN AI 크리에이터 연구소(공식 홈페이지·네이버 카페) 개설. AI·디지털 강의와 창작 활동을 이어 가고 있습니다.
 - 자격: AI-POT 2급 · AIBT 2급 · AI콘텐츠제작전문가 2급 · 출판지도사
 - 운영 블로그: 「부산 북구 별빛 길잡이」 https://blog.naver.com/start2024-
+- 운영 유튜브 채널: 「별빛길잡이 나승천」 (@별빛길잡이-나승천) https://www.youtube.com/@%EB%B3%84%EB%B9%9B%EA%B8%B8%EC%9E%A1%EC%9D%B4-%EB%82%98%EC%8A%B9%EC%B2%9C
 
 ## 신간 8권 — 전용 랜딩페이지와 판매 현황 (2026-12-29 기준)
 
@@ -198,6 +199,7 @@
 - 공식 홈페이지: https://nasc1956-debug.github.io/narun-creator/
 - 네이버 블로그 「부산 북구 별빛 길잡이」: https://blog.naver.com/start2024-
 - 네이버 카페 「NA RUN AI 크리에이터 연구소」: https://cafe.naver.com/narunaicreator
+- 공식 유튜브 채널 「별빛길잡이 나승천」(@별빛길잡이-나승천): https://www.youtube.com/@%EB%B3%84%EB%B9%9B%EA%B8%B8%EC%9E%A1%EC%9D%B4-%EB%82%98%EC%8A%B9%EC%B2%9C
 - 유페이퍼 작가 서점: https://glassinkorea.upaper.kr/
 - GitHub 저장소: https://github.com/nasc1956-debug/narun-creator
 - 크몽: https://kmong.com/gig/957385 (홈페이지 제작) · https://kmong.com/gig/974729 (홈페이지+홍보영상 통합 제작)

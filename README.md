@@ -118,11 +118,11 @@ python3 -m http.server 8000
 
 매일 아침 8시에 발행하는 「NA RUN AI 뉴스레터」를 호수별로 모아 두는 페이지입니다.
 주소: <https://nasc1956-debug.github.io/narun-creator/newsletter/>
-(호수 앵커 `#issue-006` ~ `#issue-001` — 최신 호가 맨 위)
+(호수 앵커 `#issue-007` ~ `#issue-001` — 최신 호가 맨 위)
 
 - **원고 데이터**: `data/newsletters.json` 의 `issues` 배열 (최신 호가 맨 앞)
 - **페이지 생성**: `python3 tools/build_newsletter.py` → `newsletter/index.html` 을 다시 씀
-- **호수 추가 순서**: ① `issues` 맨 앞에 새 호 항목을 복사해 `no`·`id`·`label`·`date`·`dateLabel`·`title`·`subtitle`·`summary`·`groups`·`editorNote`·`tags`를 고칩니다. ② `build_newsletter.py`를 실행합니다. ③ `index.html` 의 `#newsletter`(최신호 카드·1~6호 목록)와 `sitemap.xml` 의 `lastmod`, `llms.txt` 의 뉴스레터 목록을 새 호에 맞게 고칩니다.
+- **호수 추가 순서**: ① `issues` 맨 앞에 새 호 항목을 복사해 `no`·`id`·`label`·`date`·`dateLabel`·`title`·`subtitle`·`summary`·`groups`·`editorNote`·`tags`를 고칩니다. ② `build_newsletter.py`를 실행합니다. ③ `index.html` 의 `#newsletter`(최신호 카드·1~7호 목록)와 `sitemap.xml` 의 `lastmod`, `llms.txt` 의 뉴스레터 목록을 새 호에 맞게 고칩니다.
 - `newsletter/newsletter.css` 는 이 페이지 전용 스타일이고, 공통 색·글꼴·헤더·푸터·버튼은 `css/style.css` 를 그대로 씁니다.
 - `index.html` 의 `#newsletter` 섹션과 상단 메뉴 「AI 뉴스레터」가 이 페이지로 연결합니다.
 

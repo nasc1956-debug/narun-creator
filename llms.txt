@@ -178,11 +178,11 @@
 
 - 대상: 복지관 · 평생학습관 · 시니어·주민 행사 · 출판기념회 · 지역 소상공인 · 유튜브/SNS 홍보가 필요한 개인·단체
 - 형식: 1920×1080 FHD 영상 · 첫 멘트 전 약 10초 오프닝 전주 · 배리어프리 자막([대괄호] 음향 표기 + 가독성 큰 글씨) 기본 포함
-- 3단 패키지(안): 베이직(숏폼) 15만 원~ (45~60초 · 사진 5~8장 · 배리어프리 자막 · BGM) · 스탠다드(본편·추천) 29만 원~ (90~130초 · 약 10초 오프닝 전주 · 내레이션 · SRT · 썸네일) · 프리미엄(패키지) 49만 원~ (본편 + 숏폼 + 블로그·카톡 업로드 문구 + QR 엔딩)
+- 3단 패키지(크몽 오픈특가 · VAT 포함 · 첫 리뷰 5건 한정, 이후 정상가 전환 예정): STANDARD 베이직 99,000원 (30~45초 · 장면 5컷 이내 · 수정 1회 · 작업일 3일) · DELUXE 스탠다드 199,000원 (50~70초 · 장면 10컷 이내 · AI 예시 이미지 5컷 · 전시 안내 카드 1개 · 수정 2회 · 작업일 5일) · PREMIUM 프리미엄 349,000원 (90~120초 · 장면 20컷 이내 · AI 예시 이미지 12컷 · 전시 안내 카드 3개 · 대표 이미지 1장 · 수정 3회 · 작업일 7일). 세 패키지 공통: FHD 1920×1080·30fps MP4, 약 10초 오프닝 전주, 내레이션(AI 음성), 배경음악, 배리어프리 자막(화면 번인), SRT 자막 파일, 타이틀·엔딩 카드
 - 차별화 3가지: ① 첫 멘트 전 약 10초 오프닝 전주 ② 배리어프리 자막 ③ 유튜브·블로그·카톡 업로드 문구·썸네일까지 한 번에
 - 신청·상담 절차: ① 이메일 신청(nasc1956@gmail.com — 행사명·일정·희망 패키지·납기 기재) → ② 내용 확인 후 맞춤 상담
 - 간편 신청서(Google 폼): https://docs.google.com/forms/d/e/1FAIpQLSfJVV9aZMBLm_K5O5VBr6QX-3C48o766UDcSuOAhXcyXcGCYA/viewform
-- 크몽 안전결제 상품은 준비 중입니다(등록 전이므로 크몽 주소 없음).
+- 크몽 안전결제 판매 중: https://kmong.com/gig/1024467 (2026-12-31 승인 · 오픈특가 99,000원~)
 - 메인 페이지 섹션: https://nasc1956-debug.github.io/narun-creator/#event-video
 
 ### 3. 나런 출판 도우미 (무료 웹앱) — https://nasc1956-debug.github.io/narun-creator/pub-helper/
@@ -206,7 +206,7 @@
 - 공식 유튜브 채널 「별빛길잡이 나승천」(@별빛길잡이-나승천): https://www.youtube.com/@%EB%B3%84%EB%B9%9B%EA%B8%B8%EC%9E%A1%EC%9D%B4-%EB%82%98%EC%8A%B9%EC%B2%9C
 - 유페이퍼 작가 서점: https://glassinkorea.upaper.kr/
 - GitHub 저장소: https://github.com/nasc1956-debug/narun-creator
-- 크몽: https://kmong.com/gig/957385 (홈페이지 제작) · https://kmong.com/gig/974729 (홈페이지+홍보영상 통합 제작)
+- 크몽: https://kmong.com/gig/957385 (홈페이지 제작) · https://kmong.com/gig/974729 (홈페이지+홍보영상 통합 제작) · https://kmong.com/gig/1024467 (행사/전시 안내 영상 제작) · https://kmong.com/gig/995660 (전자책 『AI에게 맡겨도 되는 것, 절대 주면 안 되는 것』)
 - 카카오톡 독자 알림방(오픈채팅): https://open.kakao.com/o/gBLdl51i
 - AI 뉴스레터 아카이브(제001호~제006호): https://nasc1956-debug.github.io/narun-creator/newsletter/
 - 대표 영상: 《낙동강은 기억하고 있었다》 https://www.youtube.com/watch?v=O_9-gx3egb4 · 노인일자리 참여자 에티켓 교육 영상 https://www.youtube.com/watch?v=YiRalWFcfXA · 『부모님의 나이가 되어서야』 홍보영상 https://www.youtube.com/watch?v=7PU5aLKgnug · 『AI에게 맡겨도 되는 것, 절대 주면 안 되는 것』 홍보영상 https://www.youtube.com/watch?v=_71mpRhLx4E

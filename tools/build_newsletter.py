@@ -408,7 +408,7 @@ def render(data):
       <li><a href="../#web">제작 의뢰</a></li>
       <li><a href="../#videos">대표 영상</a></li>
       <li><a href="../#contact">문의</a></li>
-      <li><a href="{cafe}" target="_blank" rel="noopener">네이버 카페<span class="sr-only"> (새 창)</span></a></li>
+      <li class="footer-cafe"><a href="{cafe}" target="_blank" rel="noopener">네이버 카페<span class="sr-only"> (새 창)</span></a><span class="footer-cafe-note">- 카페에 가입하시면 필요한 강의 원본을 다운 받을 수 있습니다. -</span></li>
       <li><a href="{blog}" target="_blank" rel="noopener">부산 북구 별빛 길잡이 (네이버 블로그)<span class="sr-only"> (새 창)</span></a></li>
       <li><a href="{upaper}" target="_blank" rel="noopener" data-upaper-store>유페이퍼 작가 서점<span class="sr-only"> (새 창)</span></a></li>
       <li><a href="{kakao}" target="_blank" rel="noopener">카카오톡 독자 알림방<span class="sr-only"> (새 창)</span></a></li>

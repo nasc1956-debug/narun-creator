@@ -451,15 +451,18 @@ em { font-style: normal; }
 .cta-band-note { margin: 18px 0 0; font-size: .86rem; color: rgba(245, 241, 232, .72); }
 .cta-band-note a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .cta-band-note a:hover { color: var(--gold); }
+.cta-band .cta-cafe-note { margin: 8px 0 0; font-size: .96rem; line-height: 1.5; font-weight: 700; color: var(--gold-light); }
 
 /* ---------- 푸터 ---------- */
 .site-footer { background: var(--navy-deep); color: rgba(245, 241, 232, .82); padding: 44px 0 36px; }
 .footer-inner { display: grid; grid-template-columns: 1fr auto; gap: 24px 40px; align-items: start; }
 .footer-brand strong { font-family: var(--font-serif); font-size: 1.1rem; letter-spacing: .1em; color: var(--gold); display: block; }
 .footer-brand p { margin: 6px 0 0; font-size: .88rem; }
-.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; max-width: 700px; }
 .footer-links a { color: rgba(245, 241, 232, .86); text-decoration: none; font-size: .88rem; }
 .footer-links a:hover { color: var(--gold); text-decoration: underline; }
+.footer-links .footer-cafe { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.footer-cafe-note { font-size: .82rem; line-height: 1.45; font-weight: 600; color: var(--gold-light); }
 .footer-legal { grid-column: 1 / -1; border-top: 1px solid rgba(245, 241, 232, .16); padding-top: 18px; }
 .footer-legal p { margin: 0 0 6px; font-size: .8rem; color: rgba(245, 241, 232, .68); }
 .footer-legal a { color: rgba(245, 241, 232, .86); }

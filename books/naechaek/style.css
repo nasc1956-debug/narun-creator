@@ -465,8 +465,11 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
 }
 .store-foot p { margin: 0; flex: 1 1 320px; }
 .store-foot strong { color: var(--navy); }
-.store-foot-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.store-foot-actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; }
 .store-foot-actions .btn { white-space: nowrap; }
+/* 카페 가입 유도 문구 (2027-01-01 · 네이버 카페 주소 바로 아래) */
+.store-cafe-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.store-cafe-note { font-size: .88rem; line-height: 1.45; font-weight: 700; color: var(--gold-deep); }
 
 /* ---------- 시니어 독자 열람 팁 ---------- */
 .tips-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -522,8 +525,10 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
 }
 .author-body p { color: var(--ink-soft); font-size: 1rem; }
 .author-body p:last-of-type { margin-bottom: 20px; }
-.author-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.author-links { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; }
 .author-links .btn { min-height: 46px; padding: 10px 20px; font-size: .94rem; }
+.author-cafe-wrap { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.author-cafe-note { font-size: .88rem; line-height: 1.45; font-weight: 700; color: var(--gold-deep); }
 
 .cta-band {
   margin-top: clamp(34px, 5vw, 54px);
@@ -546,6 +551,8 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
 .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .9rem; }
 .footer-links a { color: var(--ivory); text-decoration: none; border-bottom: 1px solid rgba(245, 241, 232, .3); padding-bottom: 2px; }
 .footer-links a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+.footer-links .footer-cafe { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.footer-cafe-note { font-size: .82rem; line-height: 1.45; font-weight: 600; color: var(--gold-light); }
 .footer-legal { font-size: .8rem; color: rgba(245, 241, 232, .62); line-height: 1.75; }
 .footer-legal p { margin: 0; }
 .footer-legal a { color: var(--gold-light); text-decoration-color: rgba(232, 211, 168, .55); }
@@ -598,7 +605,8 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 10px); }
   .cta-band .cta-actions .btn { width: 100%; }
   .store-foot { flex-direction: column; align-items: stretch; }
   .store-foot p { flex: none; }
-  .store-foot-actions { flex-direction: column; }
+  .store-foot-actions { flex-direction: column; align-items: stretch; }
+  .store-foot-actions .store-cafe-wrap { width: 100%; }
   .store-foot .btn { width: 100%; }
 
   .mobile-cta {

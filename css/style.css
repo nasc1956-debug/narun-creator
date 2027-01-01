@@ -824,6 +824,9 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   background: #fdf0ed; border: 1px solid #e5b4a8; color: #8f2f1c; font-size: .9rem;
 }
 .form-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+/* 카페 가입 유도 문구 (2027-01-01 · 404 페이지 카페 버튼 아래) */
+.cafe-btn-wrap { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; max-width: 100%; }
+.cafe-btn-note { max-width: 220px; font-size: .84rem; line-height: 1.45; font-weight: 700; text-align: center; color: var(--gold-deep); }
 .form-note { margin: 0; font-size: .84rem; color: var(--muted); }
 
 .contact-info h3 { font-size: 1.02rem; margin-top: 26px; }
@@ -922,6 +925,9 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .store-cta { padding: 20px 18px; }
   .store-cta .btn { width: 100%; }
   .form-actions .btn { flex: 1 1 100%; }
+  .cafe-btn-wrap { flex: 1 1 100%; }
+  .form-actions .cafe-btn-wrap .btn { flex: none; width: 100%; }
+  .cafe-btn-note { max-width: 100%; font-size: .9rem; }
   .cafe-banner-text { padding: 28px 22px 32px; }
   .video-grid { grid-template-columns: 1fr; }
   .video-actions { gap: 14px; }

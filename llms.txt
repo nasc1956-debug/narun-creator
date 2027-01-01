@@ -202,6 +202,21 @@
 - 简体中文: https://nasc1956-debug.github.io/narun-creator/iut101/zh-hans/
 - English: https://nasc1956-debug.github.io/narun-creator/iut101/en/
 
+## 2027 새해 특별 영상 2편 (2027-01-01 공개 · 공식 유튜브 채널 「별빛길잡이 나승천」)
+
+2027년 새해 첫날 공식 유튜브 채널 「별빛길잡이 나승천」에 올린 새해 인사 영상 두 편입니다. 두 영상 모두 한국어 배리어프리 자막(환경음·음악을 [대괄호]로 안내)을 담았습니다.
+
+1. 2027 새해 인사 · NA RUN AI 크리에이터 연구소 공식 홍보영상 (0분 55초)
+   - 유튜브 제목: 2027년은 NA RUN AI 크리에이터 연구소와 함께해 주세요! | 새해 인사 · 책 · AI 뉴스레터 · 무료 강의교본
+   - 주소: https://www.youtube.com/watch?v=aYyMDyyEEa4
+   - 내용: 새해 아침을 여는 10초 전주로 시작해, 판매 중인 책 8종, 2027 신작 그림동화 3권, 매일 아침 8시 AI 뉴스레터, 평생교육원·강의용 무료 교본 4종, 배리어프리·AI 행사 안내 영상 제작을 한 편에 담은 연구소 공식 홍보영상입니다.
+2. 『2027 희망의 여정 – 하얀 양의 위대한 도전』 (1분 47초 · 시네마틱 실사풍)
+   - 유튜브 제목: 2027 희망의 여정 – 하얀 양의 위대한 도전
+   - 주소: https://www.youtube.com/watch?v=a5IJtru4pjY
+   - 내용: 좁은 울타리에 갇혀 있던 하얀 양이 황금빛 별빛을 따라 초원과 강가, 계곡과 산골 마을을 지나 눈보라 몰아치는 산길을 오르고, 눈 덮인 정상에서 새해의 첫 태양을 맞이하는 이야기입니다. 영상과 음악에 AI 생성 도구를 활용했습니다.
+
+- 메인 페이지 코너: https://nasc1956-debug.github.io/narun-creator/#newyear-videos
+
 ## 공식 채널
 
 - 공식 홈페이지: https://nasc1956-debug.github.io/narun-creator/
@@ -214,6 +229,7 @@
 - 카카오톡 독자 알림방(오픈채팅): https://open.kakao.com/o/gBLdl51i
 - AI 뉴스레터 아카이브(제001호~제007호): https://nasc1956-debug.github.io/narun-creator/newsletter/
 - 대표 영상: 《낙동강은 기억하고 있었다》 https://www.youtube.com/watch?v=O_9-gx3egb4 · 노인일자리 참여자 에티켓 교육 영상 https://www.youtube.com/watch?v=YiRalWFcfXA · 『부모님의 나이가 되어서야』 홍보영상 https://www.youtube.com/watch?v=7PU5aLKgnug · 『AI에게 맡겨도 되는 것, 절대 주면 안 되는 것』 홍보영상 https://www.youtube.com/watch?v=_71mpRhLx4E
+- 2027 새해 특별 영상 2편: 2027 새해 인사 · 연구소 공식 홍보영상 https://www.youtube.com/watch?v=aYyMDyyEEa4 · 『2027 희망의 여정 – 하얀 양의 위대한 도전』 https://www.youtube.com/watch?v=a5IJtru4pjY
 - 문의(Google 폼): https://docs.google.com/forms/d/e/1FAIpQLSe4lUDU0k5g4uM4-O88-L2Ix6E1d1zN85hxQAQB95-n0sBOjQ/viewform
 - 이메일: glassinkorea@daum.net · 행사 안내 영상 제작 신청 이메일: nasc1956@gmail.com
 
@@ -224,6 +240,7 @@
 - https://nasc1956-debug.github.io/narun-creator/newsletter/ — AI 뉴스레터 아카이브 (제001호~제007호, 매일 아침 8시 발행 · 호수 앵커 #issue-007 ~ #issue-001)
 - https://nasc1956-debug.github.io/narun-creator/#picture — 그림동화 12권 전용 코너 (2027 신작 3부작 #picture-new · 2025 AI 그림동화 9권)
 - https://nasc1956-debug.github.io/narun-creator/services/web/ — 홈페이지·랜딩페이지 제작 안내
+- https://nasc1956-debug.github.io/narun-creator/#newyear-videos — 메인 ‘2027 새해 특별 영상 2편’ 코너 (2027 새해 인사 · 연구소 공식 홍보영상 0:55 · 『2027 희망의 여정 – 하얀 양의 위대한 도전』 1:47)
 - https://nasc1956-debug.github.io/narun-creator/#event-video — 메인 ‘배리어프리·AI 행사 안내 영상 제작’ 섹션
 - https://nasc1956-debug.github.io/narun-creator/services/video/ — 배리어프리·AI 행사 안내 영상 제작 안내
 - https://nasc1956-debug.github.io/narun-creator/pub-helper/ — 나런 출판 도우미

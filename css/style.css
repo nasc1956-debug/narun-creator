@@ -702,6 +702,38 @@ ul, ol { margin: 0 0 1em; padding-left: 1.15em; }
   .video-feature-grid { grid-template-columns: 1fr; }
 }
 
+/* ---------- 2027 새해 특별 영상 2편 (2027-01-01 신설 · #newyear-videos) ---------- */
+.section-newyear {
+  position: relative;
+  color: var(--ivory);
+  background:
+    radial-gradient(circle at 88% 0%, rgba(213, 181, 117, .16), transparent 50%),
+    radial-gradient(circle at 6% 100%, rgba(213, 181, 117, .08), transparent 52%),
+    linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 55%, #16294a 100%);
+  padding: clamp(48px, 6vw, 78px) 0 clamp(52px, 6.5vw, 84px);
+  border-bottom: 1px solid rgba(213, 181, 117, .28);
+}
+.section-newyear .kicker { color: var(--gold); }
+.section-newyear .section-head h2 { color: var(--ivory); }
+.section-newyear .section-desc { color: rgba(245, 241, 232, .86); }
+.section-newyear .section-desc strong { color: var(--gold-light); }
+.newyear-grid {
+  display: grid; gap: clamp(20px, 2.6vw, 30px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.newyear-grid .video-card { box-shadow: var(--shadow-lg); }
+.newyear-grid .video-thumb { display: block; }
+.newyear-grid .video-thumb img { transition: transform .35s ease; }
+.newyear-grid .video-thumb:hover img, .newyear-grid .video-thumb:focus-visible img { transform: scale(1.03); }
+.newyear-note {
+  margin: 22px 0 0; font-size: .88rem; line-height: 1.8;
+  color: rgba(245, 241, 232, .78);
+}
+@media (max-width: 860px) {
+  .newyear-grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- 카페 ---------- */
 .cafe-section { background: var(--ivory); }
 .cafe-banner {

@@ -195,12 +195,14 @@
 
 ### 4. [이웃101] 다국어 안내 페이지 — https://nasc1956-debug.github.io/narun-creator/iut101/
 
-부산 광안리 해변 약 1분 거리의 외국인 전용 숙소 [이웃101] 안내 페이지(운영자 동의로 공개)입니다. 한국어 외에 일본어·대만 번체 중국어·중국 간체 중국어·영어 페이지가 있습니다.
+부산 광안리 해변 약 1분 거리의 외국인 전용 숙소 [이웃101] 안내 페이지(운영자 동의로 공개)입니다. 한국어·영어·일본어·대만 번체 중국어·중국 간체 중국어·독일어·프랑스어 7개 언어 페이지가 있습니다.
 - 한국어: https://nasc1956-debug.github.io/narun-creator/iut101/
 - 日本語: https://nasc1956-debug.github.io/narun-creator/iut101/ja/
 - 繁體中文: https://nasc1956-debug.github.io/narun-creator/iut101/zh-hant/
 - 简体中文: https://nasc1956-debug.github.io/narun-creator/iut101/zh-hans/
 - English: https://nasc1956-debug.github.io/narun-creator/iut101/en/
+- Deutsch: https://nasc1956-debug.github.io/narun-creator/iut101/de/
+- Français: https://nasc1956-debug.github.io/narun-creator/iut101/fr/
 
 ## 2027 새해 특별 영상 2편 (2027-01-01 공개 · 공식 유튜브 채널 「별빛길잡이 나승천」)
 

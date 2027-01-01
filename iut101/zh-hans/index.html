@@ -12,7 +12,9 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://nasc1956-debug.github.io/narun-creator/iut101/zh-hant/">
 <link rel="alternate" hreflang="zh-Hans" href="https://nasc1956-debug.github.io/narun-creator/iut101/zh-hans/">
 <link rel="alternate" hreflang="en" href="https://nasc1956-debug.github.io/narun-creator/iut101/en/">
-<link rel="alternate" hreflang="x-default" href="https://nasc1956-debug.github.io/narun-creator/iut101/">
+<link rel="alternate" hreflang="de" href="https://nasc1956-debug.github.io/narun-creator/iut101/de/">
+<link rel="alternate" hreflang="fr" href="https://nasc1956-debug.github.io/narun-creator/iut101/fr/">
+<link rel="alternate" hreflang="x-default" href="https://nasc1956-debug.github.io/narun-creator/iut101/en/">
 <link rel="alternate" type="text/plain" href="https://nasc1956-debug.github.io/narun-creator/llms.txt" title="LLMs Context">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="[이웃101]">
@@ -24,6 +26,8 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -208,6 +212,8 @@
   html[lang="ja"] body{font-family:var(--font-ja);}
   html[lang="zh-Hans"] body{font-family:var(--font-zh-sc);}
   html[lang="en"] body{font-family:var(--font-en);}
+  html[lang="de"] body{font-family:var(--font-en);}
+  html[lang="fr"] body{font-family:var(--font-en);}
   h1,h2,h3,p,ul,li{margin:0;padding:0;}
   ul{list-style:none;}
   a{color:inherit;}
@@ -224,8 +230,8 @@
   .brand-text{display:flex;flex-direction:column;line-height:1.25;min-width:0;}
   .brand-text strong{font-size:18px;color:var(--navy);font-weight:800;letter-spacing:.01em;white-space:nowrap;}
   .brand-sub{font-size:12px;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .lang-switch{display:flex;align-items:center;gap:6px;background:rgba(12,43,69,.06);padding:5px;border-radius:999px;flex:none;}
-  .lang-switch a{display:inline-block;text-align:center;text-decoration:none;border:0;background:transparent;color:var(--navy);font-size:13.5px;font-weight:700;padding:7px 13px;border-radius:999px;line-height:1.2;white-space:nowrap;transition:background .18s,color .18s,box-shadow .18s;}
+  .lang-switch{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:5px;background:rgba(12,43,69,.06);padding:5px;border-radius:999px;flex:none;}
+  .lang-switch a{display:inline-block;text-align:center;text-decoration:none;border:0;background:transparent;color:var(--navy);font-size:13px;font-weight:700;padding:7px 11px;border-radius:999px;line-height:1.2;white-space:nowrap;transition:background .18s,color .18s,box-shadow .18s;}
   .lang-switch a:hover{background:rgba(14,124,107,.14);}
   .lang-switch a.is-active{background:var(--navy);color:#fff;box-shadow:0 6px 14px -6px rgba(12,43,69,.55);}
   .lang-switch a.is-active:hover{background:var(--navy);}
@@ -233,6 +239,8 @@
   .lang-switch a[lang="ja"]{font-family:var(--font-ja);}
   .lang-switch a[lang="zh-Hans"]{font-family:var(--font-zh-sc);}
   .lang-switch a[lang="en"]{font-family:var(--font-en);}
+  .lang-switch a[lang="de"]{font-family:var(--font-en);}
+  .lang-switch a[lang="fr"]{font-family:var(--font-en);}
   a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px;}
 
   /* ---------- Hero ---------- */
@@ -390,11 +398,11 @@
     .hero-card{max-width:none;}
     .trust-wrap{margin-top:-42px;}
   }
-  @media (max-width:700px){
+  @media (max-width:860px){
     .header-inner{flex-direction:column;align-items:stretch;gap:6px;min-height:0;padding-top:6px;padding-bottom:6px;}
     .brand{justify-content:center;}
-    .lang-switch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;border-radius:14px;gap:4px;}
-    .lang-switch a{padding:6px 1px;font-size:12.5px;border-radius:10px;overflow:hidden;text-overflow:ellipsis;}
+    .lang-switch{display:flex;flex-wrap:wrap;justify-content:center;width:100%;border-radius:14px;gap:4px;}
+    .lang-switch a{flex:1 1 calc(25% - 4px);min-width:0;padding:6px 2px;font-size:12.5px;border-radius:10px;overflow:hidden;text-overflow:ellipsis;}
   }
   @media (max-width:620px){
     .trust-bar{grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -483,6 +491,8 @@
       <a href="/narun-creator/iut101/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
       <a href="/narun-creator/iut101/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" class="is-active" aria-current="page">简体中文</a>
       <a href="/narun-creator/iut101/en/" lang="en" hreflang="en">English</a>
+      <a href="/narun-creator/iut101/de/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/narun-creator/iut101/fr/" lang="fr" hreflang="fr">Français</a>
     </div>
   </div>
 </header>
@@ -887,7 +897,9 @@
     "ja": "/narun-creator/iut101/ja/",
     "zh-Hant": "/narun-creator/iut101/zh-hant/",
     "zh-Hans": "/narun-creator/iut101/zh-hans/",
-    "en": "/narun-creator/iut101/en/"
+    "en": "/narun-creator/iut101/en/",
+    "de": "/narun-creator/iut101/de/",
+    "fr": "/narun-creator/iut101/fr/"
   };
   try {
     var q = new URLSearchParams(window.location.search).get("lang");
